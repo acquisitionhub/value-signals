@@ -168,6 +168,15 @@
   "trig": [],
   "date": "2026-11-28"
  },
+ "VRSN": {
+  "signal": "GREY",
+  "strong": false,
+  "stars": 0,
+  "smart": false,
+  "idea": false,
+  "trig": [],
+  "date": "2026-11-28"
+ },
  "HEI": {
   "signal": "HOLD",
   "strong": false,
@@ -381,15 +390,6 @@
   "trig": [
    "0000078003-26-000085:cfo_exit"
   ],
-  "date": "2026-11-28"
- },
- "RBLX": {
-  "signal": "GREY",
-  "strong": false,
-  "stars": 0,
-  "smart": false,
-  "idea": false,
-  "trig": [],
   "date": "2026-11-28"
  },
  "SBUX": {
