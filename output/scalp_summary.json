@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27 17:07 UTC",
+ "updated": "2026-11-28 15:56 UTC",
  "symbol": "SPY",
  "feed": "sip",
  "rules": {
@@ -231,7 +231,7 @@
     "total_r": 0
    }
   },
-  "days": 2
+  "days": 3
  },
  "scorecard": {
   "tests": [
@@ -268,6 +268,6 @@
     "pnl": 21.66
    }
   ],
-  "verdict": "Trial running: day 4 of 30 (decision on 2026-12-24)."
+  "verdict": "Trial running: day 5 of 30 (decision on 2026-12-24)."
  }
 }
