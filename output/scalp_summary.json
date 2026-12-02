@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 16:35 UTC",
+ "updated": "2026-12-02 03:51 UTC",
  "symbol": "SPY",
  "feed": "sip",
  "rules": {
@@ -186,13 +186,13 @@
   ]
  },
  "trial": {
-  "trades": 2,
-  "win_rate": 1.0,
-  "avg_r": 0.43,
-  "total_r": 0.86,
-  "return": 0.0043,
-  "end_equity": 5021.66,
-  "max_drawdown": 0.0,
+  "trades": 5,
+  "win_rate": 0.4,
+  "avg_r": -0.476,
+  "total_r": -2.38,
+  "return": -0.0118,
+  "end_equity": 4940.8,
+  "max_drawdown": 0.0161,
   "by_setup": {
    "A": {
     "trades": 0,
@@ -201,22 +201,22 @@
     "total_r": 0
    },
    "B": {
-    "trades": 1,
-    "win_rate": 1.0,
-    "avg_r": 0.81,
-    "total_r": 0.81
+    "trades": 2,
+    "win_rate": 0.5,
+    "avg_r": -0.14,
+    "total_r": -0.28
    },
    "C1": {
-    "trades": 1,
-    "win_rate": 1.0,
-    "avg_r": 0.05,
-    "total_r": 0.05
+    "trades": 2,
+    "win_rate": 0.5,
+    "avg_r": -0.52,
+    "total_r": -1.04
    },
    "C2": {
-    "trades": 0,
-    "win_rate": null,
-    "avg_r": null,
-    "total_r": 0
+    "trades": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.06,
+    "total_r": -1.06
    },
    "D1": {
     "trades": 0,
@@ -231,19 +231,19 @@
     "total_r": 0
    }
   },
-  "days": 3
+  "days": 4
  },
  "scorecard": {
   "tests": [
    {
     "test": "Number of trades (40 or more)",
-    "value": 2,
+    "value": 5,
     "pass": false
    },
    {
     "test": "Average result per trade after costs (+0.2R or better)",
-    "value": 0.43,
-    "pass": true
+    "value": -0.476,
+    "pass": false
    },
    {
     "test": "Rules followed (90% or more)",
@@ -252,22 +252,26 @@
    },
    {
     "test": "Largest drop from a high point (6% or less)",
-    "value": 0.0,
+    "value": 0.0161,
     "pass": true
    },
    {
     "test": "Profitable weeks (at least 3 of the last 4)",
-    "value": "1 of 1",
+    "value": "1 of 2",
     "pass": null
    }
   ],
-  "passed": 3,
+  "passed": 2,
   "weeks": [
    {
     "week": "2026-W48",
     "pnl": 21.66
+   },
+   {
+    "week": "2026-W49",
+    "pnl": -80.86
    }
   ],
-  "verdict": "Trial running: day 5 of 30 (decision on 2026-12-24)."
+  "verdict": "Trial running: day 9 of 30 (decision on 2026-12-24)."
  }
 }
