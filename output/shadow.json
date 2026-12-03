@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 03:50 UTC",
+ "updated": "2026-12-03 08:34 UTC",
  "settings": {
   "odd_top_share": 0.05,
   "odd_seeds": 5,
@@ -16,26 +16,26 @@
   "confidence": 1.0,
   "exposure": 0.2,
   "now": {
-   "trend_20d": -0.0171,
-   "trend_60d": -0.0379,
-   "vol_20d": 0.3174,
-   "vs_200d": 0.0104,
-   "drawdown": -0.0513
+   "trend_20d": -0.0206,
+   "trend_60d": -0.0331,
+   "vol_20d": 0.317,
+   "vs_200d": 0.0095,
+   "drawdown": -0.0517
   },
   "stats": {
    "Calm": {
     "days": 234,
-    "share": 0.757,
+    "share": 0.755,
     "next20_avg": 0.0056,
     "next20_worst": -0.0719,
     "next20_down_share": 0.368
    },
    "Choppy": {
-    "days": 67,
-    "share": 0.217,
-    "next20_avg": 0.0179,
+    "days": 68,
+    "share": 0.219,
+    "next20_avg": 0.0171,
     "next20_worst": -0.091,
-    "next20_down_share": 0.489
+    "next20_down_share": 0.5
    },
    "Stressed": {
     "days": 8,
@@ -46,19 +46,15 @@
    }
   },
   "baseline": {
-   "next20_avg": 0.0087,
-   "next20_down_share": 0.377,
+   "next20_avg": 0.0086,
+   "next20_down_share": 0.379,
    "next20_worst": -0.091
   },
-  "oos_days": 309,
+  "oos_days": 310,
   "oos_from": "2025-09-10",
-  "history_days": 561,
+  "history_days": 562,
   "history_from": "2024-09-06",
   "recent": [
-   {
-    "d": "2026-09-08",
-    "m": "Choppy"
-   },
    {
     "d": "2026-09-09",
     "m": "Choppy"
@@ -177,7 +173,7 @@
    },
    {
     "d": "2026-10-20",
-    "m": "Calm"
+    "m": "Choppy"
    },
    {
     "d": "2026-10-21",
@@ -293,6 +289,10 @@
    },
    {
     "d": "2026-12-01",
+    "m": "Stressed"
+   },
+   {
+    "d": "2026-12-02",
     "m": "Stressed"
    }
   ]
