@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 08:34 UTC",
+ "updated": "2026-12-04 15:34 UTC",
  "settings": {
   "odd_top_share": 0.05,
   "odd_seeds": 5,
@@ -16,26 +16,26 @@
   "confidence": 1.0,
   "exposure": 0.2,
   "now": {
-   "trend_20d": -0.0206,
-   "trend_60d": -0.0331,
-   "vol_20d": 0.317,
-   "vs_200d": 0.0095,
-   "drawdown": -0.0517
+   "trend_20d": -0.005,
+   "trend_60d": -0.0347,
+   "vol_20d": 0.2725,
+   "vs_200d": -0.0037,
+   "drawdown": -0.0634
   },
   "stats": {
    "Calm": {
     "days": 234,
-    "share": 0.755,
+    "share": 0.75,
     "next20_avg": 0.0056,
     "next20_worst": -0.0719,
     "next20_down_share": 0.368
    },
    "Choppy": {
-    "days": 68,
-    "share": 0.219,
-    "next20_avg": 0.0171,
+    "days": 70,
+    "share": 0.224,
+    "next20_avg": 0.0155,
     "next20_worst": -0.091,
-    "next20_down_share": 0.5
+    "next20_down_share": 0.52
    },
    "Stressed": {
     "days": 8,
@@ -46,46 +46,38 @@
    }
   },
   "baseline": {
-   "next20_avg": 0.0086,
-   "next20_down_share": 0.379,
+   "next20_avg": 0.0084,
+   "next20_down_share": 0.384,
    "next20_worst": -0.091
   },
-  "oos_days": 310,
+  "oos_days": 312,
   "oos_from": "2025-09-10",
-  "history_days": 562,
+  "history_days": 564,
   "history_from": "2024-09-06",
   "recent": [
    {
-    "d": "2026-09-09",
-    "m": "Choppy"
-   },
-   {
-    "d": "2026-09-10",
-    "m": "Choppy"
-   },
-   {
     "d": "2026-09-11",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-09-14",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-09-15",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-09-16",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-09-17",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-09-18",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-09-21",
@@ -113,15 +105,15 @@
    },
    {
     "d": "2026-09-29",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-09-30",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-01",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-02",
@@ -141,7 +133,7 @@
    },
    {
     "d": "2026-10-08",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-09",
@@ -157,7 +149,7 @@
    },
    {
     "d": "2026-10-14",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-15",
@@ -165,15 +157,15 @@
    },
    {
     "d": "2026-10-16",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-19",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-20",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-21",
@@ -181,43 +173,43 @@
    },
    {
     "d": "2026-10-22",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-23",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-26",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-27",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-28",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-29",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-10-30",
-    "m": "Choppy"
+    "m": "Stressed"
    },
    {
     "d": "2026-11-02",
-    "m": "Choppy"
+    "m": "Stressed"
    },
    {
     "d": "2026-11-03",
-    "m": "Choppy"
+    "m": "Stressed"
    },
    {
     "d": "2026-11-04",
-    "m": "Choppy"
+    "m": "Calm"
    },
    {
     "d": "2026-11-05",
@@ -293,6 +285,14 @@
    },
    {
     "d": "2026-12-02",
+    "m": "Stressed"
+   },
+   {
+    "d": "2026-12-03",
+    "m": "Stressed"
+   },
+   {
+    "d": "2026-12-04",
     "m": "Stressed"
    }
   ]
