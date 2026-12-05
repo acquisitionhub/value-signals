@@ -1,9 +1,8 @@
-# Found by the weekly scan on 2026-11-28: passed the fundamental screen.
+# Found by the weekly scan on 2026-12-05: passed the fundamental screen.
 # Rewritten every week. The daily signals check these as well as watchlist.txt.
 MA
 BKNG
 ADBE
-INTU
 MELI
-HEI
+INTU
 EXPE

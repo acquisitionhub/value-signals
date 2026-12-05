@@ -1,21 +1,21 @@
-# Bearish setups from the weekly scan on 2026-11-28: 2+ warning signs in the accounts.
+# Bearish setups from the weekly scan on 2026-12-05: 2+ warning signs in the accounts.
 # The daily signals check their charts and price a capped-risk put spread at 3+ signs.
-SO  # 3: stretched finances (interest cover or current ratio); profit not turning into cash; bankruptcy-risk zone (Altman Z 0.97)
+CRWV  # 4: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); possible earnings manipulation (Beneish 0.12); bankruptcy-risk zone (Altman Z 0.08)
 WDC  # 3: profit not turning into cash; possible earnings manipulation (Beneish -0.18); high accruals
-RCL  # 3: paying out more than it generates; stretched finances (interest cover or current ratio); profit not turning into cash
+SO  # 3: stretched finances (interest cover or current ratio); profit not turning into cash; bankruptcy-risk zone (Altman Z 0.98)
 MRNA  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); very weak financial health (Piotroski 2/9)
-KMI  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.29)
-GM  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.24)
+RCL  # 3: paying out more than it generates; stretched finances (interest cover or current ratio); profit not turning into cash
+KMI  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.33)
 APD  # 3: paying out more than it generates (retained earnings shrinking too); stretched finances (interest cover or current ratio); profit not turning into cash
-TDG  # 3: paying out more than it generates (retained earnings shrinking too); stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.80)
+GM  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.24)
 LNG  # 3: paying out more than it generates; stretched finances (interest cover or current ratio); possible earnings manipulation (Beneish -1.57)
-TEVA  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 0.99)
+TEVA  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.00)
+VST  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.24)
 F  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 0.80)
-VST  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.20)
 PEG  # 3: paying out more than it generates; stretched finances (interest cover or current ratio); profit not turning into cash
-KHC  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 0.53)
 ROIV  # 3: retained earnings negative or shrinking; profit not turning into cash; very weak financial health (Piotroski 2/8)
-VRSN  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z -3.83)
+KHC  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 0.51)
+VRSN  # 3: retained earnings negative or shrinking; stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z -3.56)
 CVS  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
 INTC  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
 SBUX  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
@@ -23,20 +23,20 @@ NVDA  # 2: possible earnings manipulation (Beneish -1.16); high accruals
 V  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
 ABBV  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
 ORCL  # 2: retained earnings negative or shrinking; profit not turning into cash
-TXN  # 2: paying out more than it generates (retained earnings shrinking too); profit not turning into cash
 CRWD  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
+TXN  # 2: paying out more than it generates (retained earnings shrinking too); profit not turning into cash
 LIN  # 2: paying out more than it generates; stretched finances (interest cover or current ratio)
-NEE  # 2: stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.15)
-CVNA  # 2: retained earnings negative or shrinking; possible earnings manipulation (Beneish -1.39)
-LOW  # 2: retained earnings negative or shrinking; possible earnings manipulation (Beneish 7.25)
-BA  # 2: retained earnings negative or shrinking; bankruptcy-risk zone (Altman Z 1.37)
+NEE  # 2: stretched finances (interest cover or current ratio); bankruptcy-risk zone (Altman Z 1.17)
 MRVL  # 2: paying out more than it generates; possible earnings manipulation (Beneish -1.62)
+BA  # 2: retained earnings negative or shrinking; bankruptcy-risk zone (Altman Z 1.38)
+NET  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
+LOW  # 2: retained earnings negative or shrinking; possible earnings manipulation (Beneish 7.25)
 MAR  # 2: paying out more than it generates; stretched finances (interest cover or current ratio)
 DUK  # 2: stretched finances (interest cover or current ratio); profit not turning into cash
-HCA  # 2: paying out more than it generates (retained earnings shrinking too); stretched finances (interest cover or current ratio)
-NET  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
-CSX  # 2: paying out more than it generates; stretched finances (interest cover or current ratio)
 SNOW  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
-MDLZ  # 2: paying out more than it generates; stretched finances (interest cover or current ratio)
-SHW  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
+CSX  # 2: paying out more than it generates; stretched finances (interest cover or current ratio)
+HCA  # 2: paying out more than it generates (retained earnings shrinking too); stretched finances (interest cover or current ratio)
 WMB  # 2: paying out more than it generates (retained earnings shrinking too); stretched finances (interest cover or current ratio)
+JCI  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
+SHW  # 2: retained earnings negative or shrinking; stretched finances (interest cover or current ratio)
+MDLZ  # 2: paying out more than it generates; stretched finances (interest cover or current ratio)
