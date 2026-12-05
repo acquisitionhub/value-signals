@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 15:34 UTC",
+ "updated": "2026-12-05 16:01 UTC",
  "settings": {
   "odd_top_share": 0.05,
   "odd_seeds": 5,
@@ -16,11 +16,11 @@
   "confidence": 1.0,
   "exposure": 0.2,
   "now": {
-   "trend_20d": -0.005,
-   "trend_60d": -0.0347,
-   "vol_20d": 0.2725,
-   "vs_200d": -0.0037,
-   "drawdown": -0.0634
+   "trend_20d": -0.0072,
+   "trend_60d": -0.0368,
+   "vol_20d": 0.2738,
+   "vs_200d": -0.0058,
+   "drawdown": -0.0654
   },
   "stats": {
    "Calm": {
