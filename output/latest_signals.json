@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 21:56 UTC",
+ "updated": "2026-12-10 23:42 UTC",
  "mode": "daily",
  "paper": true,
  "stocks": [
@@ -24,16 +24,16 @@
     "fails fundamentals: not cheap enough vs base-case value; share count rising (dilution); possible earnings manipulation (Beneish M-Score -1.16)",
     "<b>warning filing:</b> late quarterly report notice (NT 10-Q) (2026-12-04)"
    ],
-   "price": 132.89,
+   "price": 125.44,
    "score": "2",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($200.32)"
+     "text": "price below 200-day average ($199.98)"
     },
     {
      "ok": true,
-     "text": "RSI 34, recovering from 15"
+     "text": "RSI 31, recovering from 15"
     },
     {
      "ok": true,
@@ -45,7 +45,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 34.9 pts over 3 months"
+     "text": "lagging S&P 500 by 34.7 pts over 3 months"
     }
    ],
    "weekly": {
@@ -66,7 +66,7 @@
     "cash_conversion": 0.828667262367146,
     "eps_cagr": 1.0291986247835694,
     "rev_cagr2": 0.8826841275109014,
-    "pe": 27.120408163265303,
+    "pe": 25.599999999999998,
     "interest_cover": 503.42471042471044,
     "current_ratio": 3.905263812455306,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -96,7 +96,7 @@
     "beneish": -1.1586452142087424,
     "piotroski": 4,
     "piotroski_of": 9,
-    "altman": 44.14084039668088,
+    "altman": 41.927599031300154,
     "altman_zone": "safe",
     "accruals": 0.10897476162359769
    },
@@ -105,21 +105,21 @@
     "bias": "bearish",
     "expiry": "2027-04-16",
     "legs": [
-     "Buy 2027-04-16 $135 put @ $18.60",
-     "Sell 2027-04-16 $80 put @ $2.20"
+     "Buy 2027-04-16 $125 put @ $16.25",
+     "Sell 2027-04-16 $75 put @ $2.12"
     ],
-    "max_loss": 16.400000000000002,
-    "max_gain": 38.599999999999994,
-    "gain_at_target": 38.599999999999994,
-    "breakeven": 118.6,
-    "target": 79.734,
-    "iv": 0.5951,
-    "reward_risk": 2.3536585365853653,
+    "max_loss": 14.129999999999999,
+    "max_gain": 35.870000000000005,
+    "gain_at_target": 35.60600000000001,
+    "breakeven": 110.87,
+    "target": 75.264,
+    "iv": 0.5851,
+    "reward_risk": 2.519886765746639,
     "why": "bearish setup (4 warning signs): defined-risk put spread, never a short sale; <b>triggered by a warning filing</b> (late quarterly report notice (NT 10-Q))",
     "meets_rule": true,
-    "contracts": 0,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 0.0
+    "contracts": 1,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1413.0
    },
    "trig": {
     "fired": true,
@@ -165,7 +165,7 @@
     "name": "BEARISH: TRIGGER",
     "icon": "\ud83d\udd3b",
     "action": "Read the warning filing. If it confirms the bad accounts, take the capped-risk put idea.",
-    "strength": 17.4,
+    "strength": 17.5,
     "reason": "late quarterly report notice (NT 10-Q) 2026-12-04 + 4 warning signs in the accounts"
    }
   },
@@ -190,16 +190,16 @@
     "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value; return on capital only -6%; Altman Z-Score 0.50: financial distress zone",
     "<b>warning filing:</b> exchange delisting warning (8-K 3.01) (2026-08-26)"
    ],
-   "price": 24.635,
+   "price": 25.005,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($23.27)"
+     "text": "price above 200-day average ($23.28)"
     },
     {
      "ok": false,
-     "text": "RSI 49, falling"
+     "text": "RSI 52, falling"
     },
     {
      "ok": true,
@@ -211,7 +211,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 6.8 pts over 3 months"
+     "text": "beating S&P 500 by 11.0 pts over 3 months"
     }
    ],
    "weekly": {
@@ -264,7 +264,7 @@
     "beneish": -3.2289686301164195,
     "piotroski": 5,
     "piotroski_of": 9,
-    "altman": 0.495789879213797,
+    "altman": 0.5023782233396065,
     "altman_zone": "distress",
     "accruals": -0.12121853557001994
    },
@@ -273,21 +273,21 @@
     "bias": "bearish",
     "expiry": "2027-04-16",
     "legs": [
-     "Buy 2027-04-16 $25 put @ $2.43",
-     "Sell 2027-04-16 $17.5 put @ $0.00"
+     "Buy 2027-04-16 $25 put @ $2.29",
+     "Sell 2027-04-16 $17.5 put @ $0.07"
     ],
-    "max_loss": 2.43,
-    "max_gain": 5.07,
-    "gain_at_target": 5.07,
-    "breakeven": 22.57,
+    "max_loss": 2.22,
+    "max_gain": 5.279999999999999,
+    "gain_at_target": 5.279999999999999,
+    "breakeven": 22.78,
     "target": 17.01213940114071,
-    "iv": 0.3153,
-    "reward_risk": 2.0864197530864197,
+    "iv": 0.3433,
+    "reward_risk": 2.378378378378378,
     "why": "bearish setup (4 warning signs): defined-risk put spread, never a short sale; <b>triggered by a warning filing</b> (exchange delisting warning (8-K 3.01))",
     "meets_rule": true,
     "contracts": 6,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1458.0000000000002
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1332.0
    },
    "trig": {
     "fired": true,
@@ -315,63 +315,47 @@
     "name": "BEARISH: TRIGGER",
     "icon": "\ud83d\udd3b",
     "action": "Read the warning filing. If it confirms the bad accounts, take the capped-risk put idea.",
-    "strength": 17.1,
+    "strength": 17.4,
     "reason": "exchange delisting warning (8-K 3.01) 2026-08-26 + 4 warning signs in the accounts"
    }
   },
   {
-   "ticker": "BA",
-   "name": "BOEING CO",
+   "ticker": "KMI",
+   "name": "KINDER MORGAN, INC.",
    "signal": "GREY",
    "strong": false,
    "stars": 0,
    "smart": {
-    "cluster": true,
-    "buyers": 3,
-    "total": 2008914.7000000002,
+    "cluster": false,
+    "buyers": 1,
+    "total": 14994200.0,
     "buyers_detail": [
      {
-      "owner": "Buckley Mortimer J",
-      "role": "Director",
-      "value": 998421.0000000001,
-      "last": "2026-10-30"
-     },
-     {
-      "owner": "Mollenkopf Steven M",
-      "role": "Director",
-      "value": 510426.7,
-      "last": "2026-10-30"
-     },
-     {
-      "owner": "Johri Akhil",
-      "role": "Director",
-      "value": 500067.0,
-      "last": "2026-11-17"
+      "owner": "Kinder Richard D",
+      "role": "Executive Chairman, Director, 10% owner",
+      "value": 14994200.0,
+      "last": "2026-11-06"
      }
     ],
-    "activist": {
-     "date": "2026-12-08",
-     "who": "The Boeing Company",
-     "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526491269/"
-    },
-    "confirms": true,
-    "text": "3 insiders bought $2,008,915 in 90 days: Buckley Mortimer J (Director) $998,421, Mollenkopf Steven M (Director) $510,427, Johri Akhil (Director) $500,067; activist 13D filed 2026-12-08 by The Boeing Company"
+    "activist": null,
+    "confirms": false,
+    "text": "1 insider bought $14,994,200 in 90 days: Kinder Richard D (Executive Chairman, Director, 10% owner) $14,994,200"
    },
    "holding": false,
    "source": "scan",
    "why": [
-    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; share count rising (dilution); return on capital only 7%; Altman Z-Score 1.36: financial distress zone"
+    "fails fundamentals: not cheap enough vs base-case value; return on capital only 6%; Altman Z-Score 1.29: financial distress zone"
    ],
-   "price": 162.375,
-   "score": "2",
+   "price": 32.03,
+   "score": "3",
    "checks": [
     {
-     "ok": false,
-     "text": "price below 200-day average ($207.25)"
+     "ok": true,
+     "text": "price above 200-day average ($31.78), just crossed back above"
     },
     {
-     "ok": true,
-     "text": "RSI 38, recovering from 25"
+     "ok": false,
+     "text": "RSI 48, falling"
     },
     {
      "ok": true,
@@ -379,145 +363,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 0.8x down-day volume"
-    },
-    {
-     "ok": false,
-     "text": "lagging S&P 500 by 16.6 pts over 3 months"
-    }
-   ],
-   "weekly": {
-    "confirms": false,
-    "down": true,
-    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
-   },
-   "options": "",
-   "value": {
-    "bear": null,
-    "base": null,
-    "bull": null
-   },
-   "quality": {
-    "score": 1,
-    "score_of": 3,
-    "roic": 0.07476726431945764,
-    "cash_conversion": null,
-    "eps_cagr": null,
-    "rev_cagr2": 0.07237993013382216,
-    "pe": 65.47379032258064,
-    "interest_cover": null,
-    "current_ratio": 1.1881700041622347,
-    "growth_quality": null,
-    "checks": {
-     "Return on capital >= 10%": false,
-     "Cash conversion >= 70%": null,
-     "EPS growing with revenue": null,
-     "Interest cover >= 3x": null,
-     "Current ratio >= 1": true,
-     "Retained earnings growing": false
-    }
-   },
-   "flags": [
-    "Gross margin fell from 9.9% to 4.8% in two years."
-   ],
-   "bear_score": 3,
-   "bear_signs": [
-    "retained earnings negative or shrinking",
-    "bankruptcy-risk zone (Altman Z 1.36)",
-    "price breaking down"
-   ],
-   "bear_stars": 1,
-   "bear_wait": false,
-   "forensic": {
-    "beneish": -2.977649932438561,
-    "piotroski": 6,
-    "piotroski_of": 9,
-    "altman": 1.3606723977958706,
-    "altman_zone": "distress",
-    "accruals": 0.007208916875643103
-   },
-   "option_idea": {
-    "strategy": "Bear put spread",
-    "bias": "bearish",
-    "expiry": "2027-04-16",
-    "legs": [
-     "Buy 2027-04-16 $160 put @ $12.77",
-     "Sell 2027-04-16 $120 put @ $1.58"
-    ],
-    "max_loss": 11.19,
-    "max_gain": 28.810000000000002,
-    "gain_at_target": 27.028750000000002,
-    "breakeven": 148.81,
-    "target": 121.78125,
-    "iv": 0.3877,
-    "reward_risk": 2.415437890974084,
-    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
-    "meets_rule": true,
-    "contracts": 1,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1119.0
-   },
-   "trig": {
-    "fired": false,
-    "strong": false,
-    "score": 0,
-    "fresh": false,
-    "events": [],
-    "keys": [],
-    "text": "no warning filings in 365 days"
-   },
-   "catalyst": false,
-   "rank": {
-    "tier": 5,
-    "name": "BEARISH: SETUP",
-    "icon": "\ud83d\udd3b",
-    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
-    "strength": 16.4,
-    "reason": "retained earnings negative or shrinking; bankruptcy-risk zone (Altman Z 1.36)"
-   }
-  },
-  {
-   "ticker": "GM",
-   "name": "General Motors Co",
-   "signal": "GREY",
-   "strong": false,
-   "stars": 0,
-   "smart": {
-    "cluster": false,
-    "buyers": 0,
-    "total": 0,
-    "buyers_detail": [],
-    "activist": null,
-    "confirms": false,
-    "text": "no insider buying in 90 days"
-   },
-   "holding": false,
-   "source": "scan",
-   "why": [
-    "fails fundamentals: revenue growth below threshold; return on capital only 2%; earnings per share not growing; Altman Z-Score 1.24: financial distress zone"
-   ],
-   "price": 83.08,
-   "score": "3",
-   "checks": [
-    {
-     "ok": true,
-     "text": "price above 200-day average ($80.63), just crossed back above"
+     "text": "up-day volume 1.1x down-day volume"
     },
     {
      "ok": true,
-     "text": "RSI 49, rising"
-    },
-    {
-     "ok": false,
-     "text": "MACD below signal"
-    },
-    {
-     "ok": false,
-     "text": "up-day volume 0.9x down-day volume"
-    },
-    {
-     "ok": true,
-     "text": "beating S&P 500 by 0.8 pts over 3 months"
+     "text": "beating S&P 500 by 12.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -527,218 +377,72 @@
    },
    "options": "",
    "value": {
-    "bear": 83.48178928991148,
-    "base": 144.5651497386809,
-    "bull": 223.2090969419255
+    "bear": 3.842383664719383,
+    "base": 4.091326846086712,
+    "bull": 4.343574635209056
    },
    "quality": {
-    "score": 2,
+    "score": 3,
     "score_of": 6,
-    "roic": 0.01510093288337206,
-    "cash_conversion": 1.9553419711129991,
-    "eps_cagr": -0.33162786452799375,
-    "rev_cagr2": 0.037632355197088074,
-    "pe": 25.406727828746178,
-    "interest_cover": 0.43869702910571556,
-    "current_ratio": 1.165252512266718,
-    "growth_quality": "revenue growing faster than EPS: costs rising",
+    "roic": 0.059260227532495185,
+    "cash_conversion": 1.2495037220843672,
+    "eps_cagr": 0.1368609546416304,
+    "rev_cagr2": 0.050970472035187786,
+    "pe": 23.37956204379562,
+    "interest_cover": 2.6085035891772503,
+    "current_ratio": 0.6372049976862564,
+    "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
     "checks": {
      "Return on capital >= 10%": false,
      "Cash conversion >= 70%": true,
-     "EPS growing with revenue": false,
+     "EPS growing with revenue": true,
      "Interest cover >= 3x": false,
-     "Current ratio >= 1": true,
-     "Retained earnings growing": false
+     "Current ratio >= 1": false,
+     "Retained earnings growing": true
     }
    },
    "flags": [
-    "Debt is 10.7x average free cash flow.",
-    "Interest cover only 0.4x: debt costs are heavy.",
-    "Operating margin fell from 5.4% to 1.6% in two years."
-   ],
-   "bear_score": 3,
-   "bear_signs": [
-    "retained earnings negative or shrinking",
-    "stretched finances (interest cover or current ratio)",
-    "bankruptcy-risk zone (Altman Z 1.24)"
-   ],
-   "bear_stars": 0,
-   "bear_wait": false,
-   "forensic": {
-    "beneish": null,
-    "piotroski": 6,
-    "piotroski_of": 8,
-    "altman": 1.2365117480232914,
-    "altman_zone": "distress",
-    "accruals": -0.08616064665044694
-   },
-   "option_idea": {
-    "strategy": "Bear put spread",
-    "bias": "bearish",
-    "expiry": "2027-03-19",
-    "legs": [
-     "Buy 2027-03-19 $82.5 put @ $5.59",
-     "Sell 2027-03-19 $60 put @ $0.22"
-    ],
-    "max_loss": 5.37,
-    "max_gain": 17.13,
-    "gain_at_target": 14.819999999999997,
-    "breakeven": 77.13,
-    "target": 62.31,
-    "iv": 0.3698,
-    "reward_risk": 2.7597765363128484,
-    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
-    "meets_rule": true,
-    "contracts": 2,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1074.0
-   },
-   "trig": {
-    "fired": false,
-    "strong": false,
-    "score": 1,
-    "fresh": false,
-    "events": [
-     {
-      "kind": "cfo_exit",
-      "date": "2026-10-29",
-      "weight": 1,
-      "label": "chief financial / accounting officer leaving (8-K 5.02)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526437768/d128847d8k.htm",
-      "key": "0001193125-26-437768:cfo_exit"
-     }
-    ],
-    "keys": [
-     "0001193125-26-437768:cfo_exit"
-    ],
-    "text": "chief financial / accounting officer leaving (8-K 5.02) 2026-10-29"
-   },
-   "catalyst": false,
-   "rank": {
-    "tier": 5,
-    "name": "BEARISH: SETUP",
-    "icon": "\ud83d\udd3b",
-    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
-    "strength": 13.8,
-    "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
-   }
-  },
-  {
-   "ticker": "TEVA",
-   "name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
-   "signal": "GREY",
-   "strong": false,
-   "stars": 0,
-   "smart": {
-    "cluster": false,
-    "buyers": 0,
-    "total": 0,
-    "buyers_detail": [],
-    "activist": null,
-    "confirms": false,
-    "text": "no insider buying in 90 days"
-   },
-   "holding": false,
-   "source": "scan",
-   "why": [
-    "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value; Altman Z-Score 0.96: financial distress zone"
-   ],
-   "price": 38.43000030517578,
-   "score": "2",
-   "checks": [
-    {
-     "ok": true,
-     "text": "price above 200-day average ($35.58)"
-    },
-    {
-     "ok": false,
-     "text": "RSI 39, falling"
-    },
-    {
-     "ok": false,
-     "text": "MACD below signal"
-    },
-    {
-     "ok": false,
-     "text": "up-day volume 0.9x down-day volume"
-    },
-    {
-     "ok": true,
-     "text": "beating S&P 500 by 9.9 pts over 3 months"
-    }
-   ],
-   "weekly": {
-    "confirms": false,
-    "down": false,
-    "text": "above 30-week average, 30-week average rising, weekly MACD negative"
-   },
-   "options": "",
-   "value": {
-    "bear": 11.413137646382943,
-    "base": 12.008497955959642,
-    "bull": 12.638361894966897
-   },
-   "quality": {
-    "score": 2,
-    "score_of": 4,
-    "roic": 0.3506176853055917,
-    "cash_conversion": null,
-    "eps_cagr": null,
-    "rev_cagr2": 0.04360321063104711,
-    "pe": 31.760330830723788,
-    "interest_cover": 2.3548034934497815,
-    "current_ratio": 1.0364149821640904,
-    "growth_quality": null,
-    "checks": {
-     "Return on capital >= 10%": true,
-     "Cash conversion >= 70%": null,
-     "EPS growing with revenue": null,
-     "Interest cover >= 3x": false,
-     "Current ratio >= 1": true,
-     "Retained earnings growing": false
-    }
-   },
-   "flags": [
+    "Debt is 9.5x average free cash flow.",
     "Bear case is below today's price - the thesis depends on growth continuing.",
-    "Interest cover only 2.4x: debt costs are heavy.",
-    "Negative retained earnings: past losses, or buybacks/dividends larger than profits."
+    "Interest cover only 2.6x: debt costs are heavy.",
+    "Current ratio 0.64: short-term debts exceed short-term assets."
    ],
    "bear_score": 3,
    "bear_signs": [
     "retained earnings negative or shrinking",
     "stretched finances (interest cover or current ratio)",
-    "bankruptcy-risk zone (Altman Z 0.96)"
+    "bankruptcy-risk zone (Altman Z 1.29)"
    ],
    "bear_stars": 0,
    "bear_wait": false,
    "forensic": {
-    "beneish": -2.3755133864940854,
+    "beneish": -2.542838582954444,
     "piotroski": 8,
-    "piotroski_of": 9,
-    "altman": 0.9565461202232588,
+    "piotroski_of": 8,
+    "altman": 1.2854307683130675,
     "altman_zone": "distress",
-    "accruals": -0.005969478232634813
+    "accruals": -0.03969338559189761
    },
    "option_idea": {
     "strategy": "Bear put spread",
     "bias": "bearish",
     "expiry": "2027-03-19",
     "legs": [
-     "Buy 2027-03-19 $38 put @ $3.32",
-     "Sell 2027-03-19 $24 put @ $0.00"
+     "Buy 2027-03-19 $32 put @ $1.71",
+     "Sell 2027-03-19 $20 put @ $0.00"
     ],
-    "max_loss": 3.32,
-    "max_gain": 10.68,
-    "gain_at_target": 10.68,
-    "breakeven": 34.68,
-    "target": 23.058000183105467,
-    "iv": 0.4334,
-    "reward_risk": 3.216867469879518,
+    "max_loss": 1.71,
+    "max_gain": 10.29,
+    "gain_at_target": 10.29,
+    "breakeven": 30.29,
+    "target": 19.218,
+    "iv": 0.2773,
+    "reward_risk": 6.017543859649122,
     "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
     "meets_rule": true,
-    "contracts": 4,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1328.0
+    "contracts": 8,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1368.0
    },
    "trig": {
     "fired": false,
@@ -755,421 +459,8 @@
     "name": "BEARISH: SETUP",
     "icon": "\ud83d\udd3b",
     "action": "Small put spread only, or wait for a warning filing to upgrade it.",
-    "strength": 12.2,
+    "strength": 15.0,
     "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
-   }
-  },
-  {
-   "ticker": "VST",
-   "name": "Vistra Corp.",
-   "signal": "GREY",
-   "strong": false,
-   "stars": 0,
-   "smart": {
-    "cluster": false,
-    "buyers": 0,
-    "total": 0,
-    "buyers_detail": [],
-    "activist": null,
-    "confirms": false,
-    "text": "no insider buying in 90 days"
-   },
-   "holding": false,
-   "source": "scan",
-   "why": [
-    "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value; return on capital only 7%; earnings per share not growing; Altman Z-Score 1.28: financial distress zone"
-   ],
-   "price": 137.005,
-   "score": "2",
-   "checks": [
-    {
-     "ok": false,
-     "text": "price below 200-day average ($148.77)"
-    },
-    {
-     "ok": true,
-     "text": "RSI 56, recovering from 34"
-    },
-    {
-     "ok": true,
-     "text": "MACD crossed up"
-    },
-    {
-     "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
-    },
-    {
-     "ok": false,
-     "text": "lagging S&P 500 by 2.5 pts over 3 months"
-    }
-   ],
-   "weekly": {
-    "confirms": false,
-    "down": true,
-    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
-   },
-   "options": "",
-   "value": {
-    "bear": 62.72295500002957,
-    "base": 99.24577409869944,
-    "bull": 145.14214270212966
-   },
-   "quality": {
-    "score": 2,
-    "score_of": 6,
-    "roic": 0.06919430459447762,
-    "cash_conversion": 1.487441130298273,
-    "eps_cagr": -0.21965485361538029,
-    "rev_cagr2": 0.09554393953206164,
-    "pe": 62.84633027522935,
-    "interest_cover": 1.6166242578456318,
-    "current_ratio": 0.7769595395293719,
-    "growth_quality": "revenue growing faster than EPS: costs rising",
-    "checks": {
-     "Return on capital >= 10%": false,
-     "Cash conversion >= 70%": true,
-     "EPS growing with revenue": false,
-     "Interest cover >= 3x": false,
-     "Current ratio >= 1": false,
-     "Retained earnings growing": true
-    }
-   },
-   "flags": [
-    "Debt is 7.5x average free cash flow.",
-    "Bear case is below today's price - the thesis depends on growth continuing.",
-    "Interest cover only 1.6x: debt costs are heavy.",
-    "Current ratio 0.78: short-term debts exceed short-term assets."
-   ],
-   "bear_score": 3,
-   "bear_signs": [
-    "retained earnings negative or shrinking",
-    "stretched finances (interest cover or current ratio)",
-    "bankruptcy-risk zone (Altman Z 1.28)"
-   ],
-   "bear_stars": 1,
-   "bear_wait": false,
-   "forensic": {
-    "beneish": -2.7285145178461097,
-    "piotroski": 4,
-    "piotroski_of": 8,
-    "altman": 1.281527575006652,
-    "altman_zone": "distress",
-    "accruals": -0.07881996974281393
-   },
-   "option_idea": {
-    "strategy": "Bear put spread",
-    "bias": "bearish",
-    "expiry": "2027-04-16",
-    "legs": [
-     "Buy 2027-04-16 $135 put @ $15.76",
-     "Sell 2027-04-16 $80 put @ $0.00"
-    ],
-    "max_loss": 15.76,
-    "max_gain": 39.24,
-    "gain_at_target": 37.03700000000001,
-    "breakeven": 119.24,
-    "target": 82.20299999999999,
-    "iv": 0.4998,
-    "reward_risk": 2.3500634517766508,
-    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
-    "meets_rule": true,
-    "contracts": 0,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 0.0
-   },
-   "trig": {
-    "fired": false,
-    "strong": false,
-    "score": 0,
-    "fresh": false,
-    "events": [],
-    "keys": [],
-    "text": "no warning filings in 365 days"
-   },
-   "catalyst": false,
-   "rank": {
-    "tier": 5,
-    "name": "BEARISH: SETUP",
-    "icon": "\ud83d\udd3b",
-    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
-    "strength": 11.4,
-    "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
-   }
-  },
-  {
-   "ticker": "PEG",
-   "name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
-   "signal": "GREY",
-   "strong": false,
-   "stars": 0,
-   "smart": {
-    "cluster": false,
-    "buyers": 0,
-    "total": 0,
-    "buyers_detail": [],
-    "activist": null,
-    "confirms": false,
-    "text": "no insider buying in 90 days"
-   },
-   "holding": false,
-   "source": "scan",
-   "why": [
-    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; return on capital only 6%; cash conversion only -11% of profit; earnings per share not growing"
-   ],
-   "price": 75.65,
-   "score": "3",
-   "checks": [
-    {
-     "ok": true,
-     "text": "price below 200-day average ($76.32)"
-    },
-    {
-     "ok": false,
-     "text": "RSI 56, falling"
-    },
-    {
-     "ok": true,
-     "text": "MACD crossed up"
-    },
-    {
-     "ok": false,
-     "text": "up-day volume 1.2x down-day volume"
-    },
-    {
-     "ok": true,
-     "text": "beating S&P 500 by 8.5 pts over 3 months"
-    }
-   ],
-   "weekly": {
-    "confirms": false,
-    "down": false,
-    "text": "above 30-week average, 30-week average falling, weekly MACD positive"
-   },
-   "options": "",
-   "value": {
-    "bear": null,
-    "base": null,
-    "bull": null
-   },
-   "quality": {
-    "score": 1,
-    "score_of": 6,
-    "roic": 0.06475088472296688,
-    "cash_conversion": -0.11479987589202606,
-    "eps_cagr": -0.09302034985895058,
-    "rev_cagr2": 0.040601410161249296,
-    "pe": 17.926540284360193,
-    "interest_cover": 2.9651741293532337,
-    "current_ratio": 0.8006968641114982,
-    "growth_quality": "revenue growing faster than EPS: costs rising",
-    "checks": {
-     "Return on capital >= 10%": false,
-     "Cash conversion >= 70%": false,
-     "EPS growing with revenue": false,
-     "Interest cover >= 3x": false,
-     "Current ratio >= 1": false,
-     "Retained earnings growing": true
-    }
-   },
-   "flags": [
-    "Only -11% of reported profit turned into free cash flow over 3 years.",
-    "Interest cover only 3.0x: debt costs are heavy.",
-    "Current ratio 0.80: short-term debts exceed short-term assets.",
-    "Paying out 4838% of free cash flow in buybacks and dividends: funded by debt or cash reserves."
-   ],
-   "bear_score": 3,
-   "bear_signs": [
-    "paying out more than it generates",
-    "stretched finances (interest cover or current ratio)",
-    "profit not turning into cash"
-   ],
-   "bear_stars": 0,
-   "bear_wait": false,
-   "forensic": {
-    "beneish": null,
-    "piotroski": 7,
-    "piotroski_of": 8,
-    "altman": null,
-    "altman_zone": null,
-    "accruals": -0.021155628430883297
-   },
-   "option_idea": {
-    "strategy": "Bear put spread",
-    "bias": "bearish",
-    "expiry": "2027-03-19",
-    "legs": [
-     "Buy 2027-03-19 $75 put @ $5.49",
-     "Sell 2027-03-19 $57.5 put @ $0.00"
-    ],
-    "max_loss": 5.49,
-    "max_gain": 12.01,
-    "gain_at_target": 12.01,
-    "breakeven": 69.51,
-    "target": 56.737500000000004,
-    "iv": 0.2857,
-    "reward_risk": 2.187613843351548,
-    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
-    "meets_rule": true,
-    "contracts": 2,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1098.0
-   },
-   "trig": {
-    "fired": false,
-    "strong": false,
-    "score": 0,
-    "fresh": false,
-    "events": [],
-    "keys": [],
-    "text": "no warning filings in 365 days"
-   },
-   "catalyst": false,
-   "rank": {
-    "tier": 5,
-    "name": "BEARISH: SETUP",
-    "icon": "\ud83d\udd3b",
-    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
-    "strength": 11.2,
-    "reason": "paying out more than it generates; stretched finances (interest cover or current ratio)"
-   }
-  },
-  {
-   "ticker": "CRWV",
-   "name": "CoreWeave, Inc.",
-   "signal": "GREY",
-   "strong": false,
-   "stars": 0,
-   "smart": {
-    "cluster": false,
-    "buyers": 0,
-    "total": 0,
-    "buyers_detail": [],
-    "activist": null,
-    "confirms": false,
-    "text": "no insider buying in 90 days"
-   },
-   "holding": false,
-   "source": "scan",
-   "why": [
-    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; share count rising (dilution); return on capital only -0%; possible earnings manipulation (Beneish M-Score 0.12); Altman Z-Score 0.08: financial distress zone"
-   ],
-   "price": 46.95,
-   "score": "1",
-   "checks": [
-    {
-     "ok": false,
-     "text": "price below 200-day average ($85.18)"
-    },
-    {
-     "ok": true,
-     "text": "RSI 45, recovering from 33"
-    },
-    {
-     "ok": false,
-     "text": "MACD momentum fading"
-    },
-    {
-     "ok": false,
-     "text": "up-day volume 0.8x down-day volume"
-    },
-    {
-     "ok": false,
-     "text": "lagging S&P 500 by 43.2 pts over 3 months"
-    }
-   ],
-   "weekly": {
-    "confirms": false,
-    "down": true,
-    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
-   },
-   "options": "",
-   "value": {
-    "bear": null,
-    "base": null,
-    "bull": null
-   },
-   "quality": {
-    "score": 0,
-    "score_of": 3,
-    "roic": -0.0016838886057179926,
-    "cash_conversion": null,
-    "eps_cagr": null,
-    "rev_cagr2": 3.7335096426560606,
-    "pe": null,
-    "interest_cover": -0.04006968641114982,
-    "current_ratio": 0.4554744525547445,
-    "growth_quality": null,
-    "checks": {
-     "Return on capital >= 10%": false,
-     "Cash conversion >= 70%": null,
-     "EPS growing with revenue": null,
-     "Interest cover >= 3x": false,
-     "Current ratio >= 1": false,
-     "Retained earnings growing": null
-    }
-   },
-   "flags": [
-    "Loss-making on a net income basis in the latest year.",
-    "Interest cover only -0.0x: debt costs are heavy.",
-    "Current ratio 0.46: short-term debts exceed short-term assets.",
-    "Negative retained earnings: past losses, or buybacks/dividends larger than profits."
-   ],
-   "bear_score": 5,
-   "bear_signs": [
-    "retained earnings negative or shrinking",
-    "stretched finances (interest cover or current ratio)",
-    "possible earnings manipulation (Beneish 0.12)",
-    "bankruptcy-risk zone (Altman Z 0.08)",
-    "price breaking down"
-   ],
-   "bear_stars": 2,
-   "bear_wait": false,
-   "forensic": {
-    "beneish": 0.12273016816068033,
-    "piotroski": 4,
-    "piotroski_of": 8,
-    "altman": 0.07524670322385603,
-    "altman_zone": "distress",
-    "accruals": -0.12586579280554108
-   },
-   "option_idea": {
-    "strategy": "Bear put spread",
-    "bias": "bearish",
-    "expiry": "2027-04-16",
-    "legs": [
-     "Buy 2027-04-16 $45 put @ $9.57",
-     "Sell 2027-04-16 $35 put @ $4.67"
-    ],
-    "max_loss": 4.9,
-    "max_gain": 5.1,
-    "gain_at_target": 4.887499999999994,
-    "breakeven": 40.1,
-    "target": 35.212500000000006,
-    "iv": 1.0428,
-    "reward_risk": 0.9974489795918354,
-    "why": "bearish setup (5 warning signs): defined-risk put spread, never a short sale",
-    "meets_rule": false,
-    "contracts": 3,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1470.0
-   },
-   "trig": {
-    "fired": false,
-    "strong": false,
-    "score": 0,
-    "fresh": false,
-    "events": [],
-    "keys": [],
-    "text": "no warning filings in 365 days"
-   },
-   "catalyst": false,
-   "rank": {
-    "tier": 6,
-    "name": "WATCH",
-    "icon": "\ud83d\udc40",
-    "action": "No trade yet. Check again when it changes tier.",
-    "strength": 11.0,
-    "reason": "bad accounts, chart still rising: wait"
    }
   },
   {
@@ -1192,20 +483,20 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; return on capital only -58%; Altman Z-Score 0.80: financial distress zone"
    ],
-   "price": 11.52,
-   "score": "2",
+   "price": 11.415,
+   "score": "1",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($12.83)"
+     "text": "price below 200-day average ($12.82)"
     },
     {
      "ok": true,
-     "text": "RSI 44, recovering from 32"
+     "text": "RSI 43, recovering from 32"
     },
     {
-     "ok": true,
-     "text": "MACD crossed up"
+     "ok": false,
+     "text": "MACD below signal"
     },
     {
      "ok": false,
@@ -1213,7 +504,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 12.0 pts over 3 months"
+     "text": "lagging S&P 500 by 9.6 pts over 3 months"
     }
    ],
    "weekly": {
@@ -1265,7 +556,7 @@
     "beneish": null,
     "piotroski": 3,
     "piotroski_of": 6,
-    "altman": 0.7962658799366565,
+    "altman": 0.7952757661835954,
     "altman_zone": "distress",
     "accruals": null
    },
@@ -1274,21 +565,735 @@
     "bias": "bearish",
     "expiry": "2027-03-19",
     "legs": [
-     "Buy 2027-03-19 $12 put @ $1.19",
-     "Sell 2027-03-19 $9 put @ $0.15"
+     "Buy 2027-03-19 $11 put @ $0.70",
+     "Sell 2027-03-19 $9 put @ $0.12"
     ],
-    "max_loss": 1.04,
-    "max_gain": 1.96,
-    "gain_at_target": 1.96,
-    "breakeven": 10.96,
-    "target": 8.64,
-    "iv": 0.4024,
-    "reward_risk": 1.8846153846153846,
+    "max_loss": 0.58,
+    "max_gain": 1.42,
+    "gain_at_target": 1.42,
+    "breakeven": 10.42,
+    "target": 8.56125,
+    "iv": 0.4044,
+    "reward_risk": 2.4482758620689657,
     "why": "bearish setup (4 warning signs): defined-risk put spread, never a short sale",
+    "meets_rule": true,
+    "contracts": 25,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1449.9999999999998
+   },
+   "trig": {
+    "fired": false,
+    "strong": false,
+    "score": 0,
+    "fresh": false,
+    "events": [],
+    "keys": [],
+    "text": "no warning filings in 365 days"
+   },
+   "catalyst": false,
+   "rank": {
+    "tier": 5,
+    "name": "BEARISH: SETUP",
+    "icon": "\ud83d\udd3b",
+    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
+    "strength": 13.4,
+    "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
+   }
+  },
+  {
+   "ticker": "GM",
+   "name": "General Motors Co",
+   "signal": "GREY",
+   "strong": false,
+   "stars": 0,
+   "smart": {
+    "cluster": false,
+    "buyers": 0,
+    "total": 0,
+    "buyers_detail": [],
+    "activist": null,
+    "confirms": false,
+    "text": "no insider buying in 90 days"
+   },
+   "holding": false,
+   "source": "scan",
+   "why": [
+    "fails fundamentals: revenue growth below threshold; return on capital only 2%; earnings per share not growing; Altman Z-Score 1.23: financial distress zone"
+   ],
+   "price": 81.7,
+   "score": "3",
+   "checks": [
+    {
+     "ok": true,
+     "text": "price above 200-day average ($80.63), just crossed back above"
+    },
+    {
+     "ok": true,
+     "text": "RSI 45, rising"
+    },
+    {
+     "ok": false,
+     "text": "MACD below signal"
+    },
+    {
+     "ok": false,
+     "text": "up-day volume 0.9x down-day volume"
+    },
+    {
+     "ok": true,
+     "text": "beating S&P 500 by 3.4 pts over 3 months"
+    }
+   ],
+   "weekly": {
+    "confirms": false,
+    "down": false,
+    "text": "below 30-week average, 30-week average rising, weekly MACD negative"
+   },
+   "options": "",
+   "value": {
+    "bear": 83.48178928991148,
+    "base": 144.5651497386809,
+    "bull": 223.2090969419255
+   },
+   "quality": {
+    "score": 2,
+    "score_of": 6,
+    "roic": 0.01510093288337206,
+    "cash_conversion": 1.9553419711129991,
+    "eps_cagr": -0.33162786452799375,
+    "rev_cagr2": 0.037632355197088074,
+    "pe": 24.984709480122326,
+    "interest_cover": 0.43869702910571556,
+    "current_ratio": 1.165252512266718,
+    "growth_quality": "revenue growing faster than EPS: costs rising",
+    "checks": {
+     "Return on capital >= 10%": false,
+     "Cash conversion >= 70%": true,
+     "EPS growing with revenue": false,
+     "Interest cover >= 3x": false,
+     "Current ratio >= 1": true,
+     "Retained earnings growing": false
+    }
+   },
+   "flags": [
+    "Debt is 10.7x average free cash flow.",
+    "Interest cover only 0.4x: debt costs are heavy.",
+    "Operating margin fell from 5.4% to 1.6% in two years."
+   ],
+   "bear_score": 3,
+   "bear_signs": [
+    "retained earnings negative or shrinking",
+    "stretched finances (interest cover or current ratio)",
+    "bankruptcy-risk zone (Altman Z 1.23)"
+   ],
+   "bear_stars": 0,
+   "bear_wait": false,
+   "forensic": {
+    "beneish": null,
+    "piotroski": 6,
+    "piotroski_of": 8,
+    "altman": 1.2328180987724342,
+    "altman_zone": "distress",
+    "accruals": -0.08616064665044694
+   },
+   "option_idea": {
+    "strategy": "Bear put spread",
+    "bias": "bearish",
+    "expiry": "2027-03-19",
+    "legs": [
+     "Buy 2027-03-19 $82.5 put @ $6.74",
+     "Sell 2027-03-19 $60 put @ $0.54"
+    ],
+    "max_loss": 6.2,
+    "max_gain": 16.3,
+    "gain_at_target": 15.024999999999995,
+    "breakeven": 76.3,
+    "target": 61.275000000000006,
+    "iv": 0.3868,
+    "reward_risk": 2.4233870967741926,
+    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
+    "meets_rule": true,
+    "contracts": 2,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1240.0
+   },
+   "trig": {
+    "fired": false,
+    "strong": false,
+    "score": 1,
+    "fresh": false,
+    "events": [
+     {
+      "kind": "cfo_exit",
+      "date": "2026-10-29",
+      "weight": 1,
+      "label": "chief financial / accounting officer leaving (8-K 5.02)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526437768/d128847d8k.htm",
+      "key": "0001193125-26-437768:cfo_exit"
+     }
+    ],
+    "keys": [
+     "0001193125-26-437768:cfo_exit"
+    ],
+    "text": "chief financial / accounting officer leaving (8-K 5.02) 2026-10-29"
+   },
+   "catalyst": false,
+   "rank": {
+    "tier": 5,
+    "name": "BEARISH: SETUP",
+    "icon": "\ud83d\udd3b",
+    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
+    "strength": 13.4,
+    "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
+   }
+  },
+  {
+   "ticker": "TEVA",
+   "name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
+   "signal": "GREY",
+   "strong": false,
+   "stars": 0,
+   "smart": {
+    "cluster": false,
+    "buyers": 0,
+    "total": 0,
+    "buyers_detail": [],
+    "activist": null,
+    "confirms": false,
+    "text": "no insider buying in 90 days"
+   },
+   "holding": false,
+   "source": "scan",
+   "why": [
+    "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value; Altman Z-Score 0.93: financial distress zone"
+   ],
+   "price": 37.220001220703125,
+   "score": "2",
+   "checks": [
+    {
+     "ok": true,
+     "text": "price above 200-day average ($35.60)"
+    },
+    {
+     "ok": false,
+     "text": "RSI 35, falling"
+    },
+    {
+     "ok": false,
+     "text": "MACD below signal"
+    },
+    {
+     "ok": false,
+     "text": "up-day volume 0.9x down-day volume"
+    },
+    {
+     "ok": true,
+     "text": "beating S&P 500 by 8.1 pts over 3 months"
+    }
+   ],
+   "weekly": {
+    "confirms": false,
+    "down": false,
+    "text": "above 30-week average, 30-week average rising, weekly MACD negative"
+   },
+   "options": "",
+   "value": {
+    "bear": 11.413137646382943,
+    "base": 12.008497955959642,
+    "bull": 12.638361894966897
+   },
+   "quality": {
+    "score": 2,
+    "score_of": 4,
+    "roic": 0.3506176853055917,
+    "cash_conversion": null,
+    "eps_cagr": null,
+    "rev_cagr2": 0.04360321063104711,
+    "pe": 30.760331587357957,
+    "interest_cover": 2.3548034934497815,
+    "current_ratio": 1.0364149821640904,
+    "growth_quality": null,
+    "checks": {
+     "Return on capital >= 10%": true,
+     "Cash conversion >= 70%": null,
+     "EPS growing with revenue": null,
+     "Interest cover >= 3x": false,
+     "Current ratio >= 1": true,
+     "Retained earnings growing": false
+    }
+   },
+   "flags": [
+    "Bear case is below today's price - the thesis depends on growth continuing.",
+    "Interest cover only 2.4x: debt costs are heavy.",
+    "Negative retained earnings: past losses, or buybacks/dividends larger than profits."
+   ],
+   "bear_score": 3,
+   "bear_signs": [
+    "retained earnings negative or shrinking",
+    "stretched finances (interest cover or current ratio)",
+    "bankruptcy-risk zone (Altman Z 0.93)"
+   ],
+   "bear_stars": 0,
+   "bear_wait": false,
+   "forensic": {
+    "beneish": -2.3755133864940854,
+    "piotroski": 8,
+    "piotroski_of": 9,
+    "altman": 0.9308307836469958,
+    "altman_zone": "distress",
+    "accruals": -0.005969478232634813
+   },
+   "option_idea": {
+    "strategy": "Bear put spread",
+    "bias": "bearish",
+    "expiry": "2027-03-19",
+    "legs": [
+     "Buy 2027-03-19 $37 put @ $2.77",
+     "Sell 2027-03-19 $24 put @ $0.00"
+    ],
+    "max_loss": 2.77,
+    "max_gain": 10.23,
+    "gain_at_target": 10.23,
+    "breakeven": 34.23,
+    "target": 22.332000732421875,
+    "iv": 0.3745,
+    "reward_risk": 3.693140794223827,
+    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
+    "meets_rule": true,
+    "contracts": 5,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1385.0
+   },
+   "trig": {
+    "fired": false,
+    "strong": false,
+    "score": 0,
+    "fresh": false,
+    "events": [],
+    "keys": [],
+    "text": "no warning filings in 365 days"
+   },
+   "catalyst": false,
+   "rank": {
+    "tier": 5,
+    "name": "BEARISH: SETUP",
+    "icon": "\ud83d\udd3b",
+    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
+    "strength": 12.7,
+    "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
+   }
+  },
+  {
+   "ticker": "PEG",
+   "name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
+   "signal": "GREY",
+   "strong": false,
+   "stars": 0,
+   "smart": {
+    "cluster": false,
+    "buyers": 0,
+    "total": 0,
+    "buyers_detail": [],
+    "activist": null,
+    "confirms": false,
+    "text": "no insider buying in 90 days"
+   },
+   "holding": false,
+   "source": "scan",
+   "why": [
+    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; return on capital only 6%; cash conversion only -11% of profit; earnings per share not growing"
+   ],
+   "price": 73.73,
+   "score": "3",
+   "checks": [
+    {
+     "ok": true,
+     "text": "price below 200-day average ($75.60)"
+    },
+    {
+     "ok": false,
+     "text": "RSI 47, falling"
+    },
+    {
+     "ok": true,
+     "text": "MACD crossed up"
+    },
+    {
+     "ok": false,
+     "text": "up-day volume 1.1x down-day volume"
+    },
+    {
+     "ok": true,
+     "text": "beating S&P 500 by 10.5 pts over 3 months"
+    }
+   ],
+   "weekly": {
+    "confirms": false,
+    "down": false,
+    "text": "below 30-week average, 30-week average falling, weekly MACD positive"
+   },
+   "options": "",
+   "value": {
+    "bear": null,
+    "base": null,
+    "bull": null
+   },
+   "quality": {
+    "score": 1,
+    "score_of": 6,
+    "roic": 0.06475088472296688,
+    "cash_conversion": -0.11479987589202606,
+    "eps_cagr": -0.09302034985895058,
+    "rev_cagr2": 0.040601410161249296,
+    "pe": 17.471563981042657,
+    "interest_cover": 2.9651741293532337,
+    "current_ratio": 0.8006968641114982,
+    "growth_quality": "revenue growing faster than EPS: costs rising",
+    "checks": {
+     "Return on capital >= 10%": false,
+     "Cash conversion >= 70%": false,
+     "EPS growing with revenue": false,
+     "Interest cover >= 3x": false,
+     "Current ratio >= 1": false,
+     "Retained earnings growing": true
+    }
+   },
+   "flags": [
+    "Only -11% of reported profit turned into free cash flow over 3 years.",
+    "Interest cover only 3.0x: debt costs are heavy.",
+    "Current ratio 0.80: short-term debts exceed short-term assets.",
+    "Paying out 4838% of free cash flow in buybacks and dividends: funded by debt or cash reserves."
+   ],
+   "bear_score": 3,
+   "bear_signs": [
+    "paying out more than it generates",
+    "stretched finances (interest cover or current ratio)",
+    "profit not turning into cash"
+   ],
+   "bear_stars": 0,
+   "bear_wait": false,
+   "forensic": {
+    "beneish": null,
+    "piotroski": 7,
+    "piotroski_of": 8,
+    "altman": null,
+    "altman_zone": null,
+    "accruals": -0.021155628430883297
+   },
+   "option_idea": {
+    "strategy": "Bear put spread",
+    "bias": "bearish",
+    "expiry": "2027-03-19",
+    "legs": [
+     "Buy 2027-03-19 $72.5 put @ $4.14",
+     "Sell 2027-03-19 $55 put @ $0.00"
+    ],
+    "max_loss": 4.14,
+    "max_gain": 13.36,
+    "gain_at_target": 13.0625,
+    "breakeven": 68.36,
+    "target": 55.2975,
+    "iv": 0.2461,
+    "reward_risk": 3.155193236714976,
+    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
+    "meets_rule": true,
+    "contracts": 3,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1241.9999999999998
+   },
+   "trig": {
+    "fired": false,
+    "strong": false,
+    "score": 0,
+    "fresh": false,
+    "events": [],
+    "keys": [],
+    "text": "no warning filings in 365 days"
+   },
+   "catalyst": false,
+   "rank": {
+    "tier": 5,
+    "name": "BEARISH: SETUP",
+    "icon": "\ud83d\udd3b",
+    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
+    "strength": 12.2,
+    "reason": "paying out more than it generates; stretched finances (interest cover or current ratio)"
+   }
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra Corp.",
+   "signal": "GREY",
+   "strong": false,
+   "stars": 0,
+   "smart": {
+    "cluster": false,
+    "buyers": 0,
+    "total": 0,
+    "buyers_detail": [],
+    "activist": null,
+    "confirms": false,
+    "text": "no insider buying in 90 days"
+   },
+   "holding": false,
+   "source": "scan",
+   "why": [
+    "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value; return on capital only 7%; earnings per share not growing; Altman Z-Score 1.25: financial distress zone"
+   ],
+   "price": 131.64,
+   "score": "2",
+   "checks": [
+    {
+     "ok": false,
+     "text": "price below 200-day average ($148.56)"
+    },
+    {
+     "ok": true,
+     "text": "RSI 50, recovering from 34"
+    },
+    {
+     "ok": true,
+     "text": "MACD crossed up"
+    },
+    {
+     "ok": false,
+     "text": "up-day volume 1.0x down-day volume"
+    },
+    {
+     "ok": false,
+     "text": "lagging S&P 500 by 3.5 pts over 3 months"
+    }
+   ],
+   "weekly": {
+    "confirms": false,
+    "down": true,
+    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
+   },
+   "options": "",
+   "value": {
+    "bear": 62.72295500002957,
+    "base": 99.24577409869944,
+    "bull": 145.14214270212966
+   },
+   "quality": {
+    "score": 2,
+    "score_of": 6,
+    "roic": 0.06919430459447762,
+    "cash_conversion": 1.487441130298273,
+    "eps_cagr": -0.21965485361538029,
+    "rev_cagr2": 0.09554393953206164,
+    "pe": 60.38532110091742,
+    "interest_cover": 1.6166242578456318,
+    "current_ratio": 0.7769595395293719,
+    "growth_quality": "revenue growing faster than EPS: costs rising",
+    "checks": {
+     "Return on capital >= 10%": false,
+     "Cash conversion >= 70%": true,
+     "EPS growing with revenue": false,
+     "Interest cover >= 3x": false,
+     "Current ratio >= 1": false,
+     "Retained earnings growing": true
+    }
+   },
+   "flags": [
+    "Debt is 7.5x average free cash flow.",
+    "Bear case is below today's price - the thesis depends on growth continuing.",
+    "Interest cover only 1.6x: debt costs are heavy.",
+    "Current ratio 0.78: short-term debts exceed short-term assets."
+   ],
+   "bear_score": 3,
+   "bear_signs": [
+    "retained earnings negative or shrinking",
+    "stretched finances (interest cover or current ratio)",
+    "bankruptcy-risk zone (Altman Z 1.25)"
+   ],
+   "bear_stars": 1,
+   "bear_wait": false,
+   "forensic": {
+    "beneish": -2.7285145178461097,
+    "piotroski": 4,
+    "piotroski_of": 8,
+    "altman": 1.250993357672047,
+    "altman_zone": "distress",
+    "accruals": -0.07881996974281393
+   },
+   "option_idea": {
+    "strategy": "Bear put spread",
+    "bias": "bearish",
+    "expiry": "2027-04-16",
+    "legs": [
+     "Buy 2027-04-16 $130 put @ $14.59",
+     "Sell 2027-04-16 $80 put @ $0.69"
+    ],
+    "max_loss": 13.9,
+    "max_gain": 36.1,
+    "gain_at_target": 36.1,
+    "breakeven": 116.1,
+    "target": 78.984,
+    "iv": 0.5005,
+    "reward_risk": 2.597122302158273,
+    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
+    "meets_rule": true,
+    "contracts": 1,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1390.0
+   },
+   "trig": {
+    "fired": false,
+    "strong": false,
+    "score": 0,
+    "fresh": false,
+    "events": [],
+    "keys": [],
+    "text": "no warning filings in 365 days"
+   },
+   "catalyst": false,
+   "rank": {
+    "tier": 5,
+    "name": "BEARISH: SETUP",
+    "icon": "\ud83d\udd3b",
+    "action": "Small put spread only, or wait for a warning filing to upgrade it.",
+    "strength": 11.6,
+    "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
+   }
+  },
+  {
+   "ticker": "BA",
+   "name": "BOEING CO",
+   "signal": "GREY",
+   "strong": false,
+   "stars": 0,
+   "smart": {
+    "cluster": true,
+    "buyers": 3,
+    "total": 2008914.7000000002,
+    "buyers_detail": [
+     {
+      "owner": "Buckley Mortimer J",
+      "role": "Director",
+      "value": 998421.0000000001,
+      "last": "2026-10-30"
+     },
+     {
+      "owner": "Mollenkopf Steven M",
+      "role": "Director",
+      "value": 510426.7,
+      "last": "2026-10-30"
+     },
+     {
+      "owner": "Johri Akhil",
+      "role": "Director",
+      "value": 500067.0,
+      "last": "2026-11-17"
+     }
+    ],
+    "activist": {
+     "date": "2026-12-08",
+     "who": "The Boeing Company",
+     "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526491269/"
+    },
+    "confirms": true,
+    "text": "3 insiders bought $2,008,915 in 90 days: Buckley Mortimer J (Director) $998,421, Mollenkopf Steven M (Director) $510,427, Johri Akhil (Director) $500,067; activist 13D filed 2026-12-08 by The Boeing Company"
+   },
+   "holding": false,
+   "source": "scan",
+   "why": [
+    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; share count rising (dilution); return on capital only 7%; Altman Z-Score 1.35: financial distress zone"
+   ],
+   "price": 158.065,
+   "score": "1",
+   "checks": [
+    {
+     "ok": false,
+     "text": "price below 200-day average ($206.88)"
+    },
+    {
+     "ok": true,
+     "text": "RSI 34, recovering from 25"
+    },
+    {
+     "ok": false,
+     "text": "MACD below signal"
+    },
+    {
+     "ok": false,
+     "text": "up-day volume 0.7x down-day volume"
+    },
+    {
+     "ok": false,
+     "text": "lagging S&P 500 by 17.2 pts over 3 months"
+    }
+   ],
+   "weekly": {
+    "confirms": false,
+    "down": true,
+    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
+   },
+   "options": "",
+   "value": {
+    "bear": null,
+    "base": null,
+    "bull": null
+   },
+   "quality": {
+    "score": 1,
+    "score_of": 3,
+    "roic": 0.07476726431945764,
+    "cash_conversion": null,
+    "eps_cagr": null,
+    "rev_cagr2": 0.07237993013382216,
+    "pe": 63.73588709677419,
+    "interest_cover": null,
+    "current_ratio": 1.1881700041622347,
+    "growth_quality": null,
+    "checks": {
+     "Return on capital >= 10%": false,
+     "Cash conversion >= 70%": null,
+     "EPS growing with revenue": null,
+     "Interest cover >= 3x": null,
+     "Current ratio >= 1": true,
+     "Retained earnings growing": false
+    }
+   },
+   "flags": [
+    "Gross margin fell from 9.9% to 4.8% in two years."
+   ],
+   "bear_score": 3,
+   "bear_signs": [
+    "retained earnings negative or shrinking",
+    "bankruptcy-risk zone (Altman Z 1.35)",
+    "price breaking down"
+   ],
+   "bear_stars": 1,
+   "bear_wait": false,
+   "forensic": {
+    "beneish": -2.977649932438561,
+    "piotroski": 6,
+    "piotroski_of": 9,
+    "altman": 1.3485619909841393,
+    "altman_zone": "distress",
+    "accruals": 0.007208916875643103
+   },
+   "option_idea": {
+    "strategy": "Bear put spread",
+    "bias": "bearish",
+    "expiry": "2027-04-16",
+    "legs": [
+     "Buy 2027-04-16 $160 put @ $15.49",
+     "Sell 2027-04-16 $120 put @ $1.87"
+    ],
+    "max_loss": 13.620000000000001,
+    "max_gain": 26.38,
+    "gain_at_target": 26.38,
+    "breakeven": 146.38,
+    "target": 118.54875,
+    "iv": 0.3915,
+    "reward_risk": 1.936857562408223,
+    "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
     "meets_rule": false,
-    "contracts": 14,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1456.0
+    "contracts": 1,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1362.0
    },
    "trig": {
     "fired": false,
@@ -1305,7 +1310,146 @@
     "name": "WATCH",
     "icon": "\ud83d\udc40",
     "action": "No trade yet. Check again when it changes tier.",
-    "strength": 9.9,
+    "strength": 12.9,
+    "reason": "bad accounts, chart still rising: wait"
+   }
+  },
+  {
+   "ticker": "CRWV",
+   "name": "CoreWeave, Inc.",
+   "signal": "GREY",
+   "strong": false,
+   "stars": 0,
+   "smart": {
+    "cluster": false,
+    "buyers": 0,
+    "total": 0,
+    "buyers_detail": [],
+    "activist": null,
+    "confirms": false,
+    "text": "no insider buying in 90 days"
+   },
+   "holding": false,
+   "source": "scan",
+   "why": [
+    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; share count rising (dilution); return on capital only -0%; possible earnings manipulation (Beneish M-Score 0.12); Altman Z-Score 0.06: financial distress zone"
+   ],
+   "price": 43.93,
+   "score": "1",
+   "checks": [
+    {
+     "ok": false,
+     "text": "price below 200-day average ($84.91)"
+    },
+    {
+     "ok": true,
+     "text": "RSI 42, recovering from 33"
+    },
+    {
+     "ok": false,
+     "text": "MACD momentum fading"
+    },
+    {
+     "ok": false,
+     "text": "up-day volume 0.8x down-day volume"
+    },
+    {
+     "ok": false,
+     "text": "lagging S&P 500 by 42.9 pts over 3 months"
+    }
+   ],
+   "weekly": {
+    "confirms": false,
+    "down": true,
+    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
+   },
+   "options": "",
+   "value": {
+    "bear": null,
+    "base": null,
+    "bull": null
+   },
+   "quality": {
+    "score": 0,
+    "score_of": 3,
+    "roic": -0.0016838886057179926,
+    "cash_conversion": null,
+    "eps_cagr": null,
+    "rev_cagr2": 3.7335096426560606,
+    "pe": null,
+    "interest_cover": -0.04006968641114982,
+    "current_ratio": 0.4554744525547445,
+    "growth_quality": null,
+    "checks": {
+     "Return on capital >= 10%": false,
+     "Cash conversion >= 70%": null,
+     "EPS growing with revenue": null,
+     "Interest cover >= 3x": false,
+     "Current ratio >= 1": false,
+     "Retained earnings growing": null
+    }
+   },
+   "flags": [
+    "Loss-making on a net income basis in the latest year.",
+    "Interest cover only -0.0x: debt costs are heavy.",
+    "Current ratio 0.46: short-term debts exceed short-term assets.",
+    "Negative retained earnings: past losses, or buybacks/dividends larger than profits."
+   ],
+   "bear_score": 5,
+   "bear_signs": [
+    "retained earnings negative or shrinking",
+    "stretched finances (interest cover or current ratio)",
+    "possible earnings manipulation (Beneish 0.12)",
+    "bankruptcy-risk zone (Altman Z 0.06)",
+    "price breaking down"
+   ],
+   "bear_stars": 2,
+   "bear_wait": false,
+   "forensic": {
+    "beneish": 0.12273016816068033,
+    "piotroski": 4,
+    "piotroski_of": 8,
+    "altman": 0.05805976476800724,
+    "altman_zone": "distress",
+    "accruals": -0.12586579280554108
+   },
+   "option_idea": {
+    "strategy": "Bear put spread",
+    "bias": "bearish",
+    "expiry": "2027-04-16",
+    "legs": [
+     "Buy 2027-04-16 $45 put @ $10.99",
+     "Sell 2027-04-16 $35 put @ $5.22"
+    ],
+    "max_loss": 5.7700000000000005,
+    "max_gain": 4.2299999999999995,
+    "gain_at_target": 4.2299999999999995,
+    "breakeven": 39.23,
+    "target": 32.9475,
+    "iv": 0.9741,
+    "reward_risk": 0.7331022530329288,
+    "why": "bearish setup (5 warning signs): defined-risk put spread, never a short sale",
+    "meets_rule": false,
+    "contracts": 2,
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1154.0
+   },
+   "trig": {
+    "fired": false,
+    "strong": false,
+    "score": 0,
+    "fresh": false,
+    "events": [],
+    "keys": [],
+    "text": "no warning filings in 365 days"
+   },
+   "catalyst": false,
+   "rank": {
+    "tier": 6,
+    "name": "WATCH",
+    "icon": "\ud83d\udc40",
+    "action": "No trade yet. Check again when it changes tier.",
+    "strength": 10.7,
     "reason": "bad accounts, chart still rising: wait"
    }
   },
@@ -1329,16 +1473,16 @@
    "why": [
     "fails fundamentals: free cash flow not consistently positive; no price or no valuation; return on capital only 0%; cash conversion only -162% of profit; earnings per share not growing"
    ],
-   "price": 309.02,
+   "price": 297.835,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($292.76)"
+     "text": "price above 200-day average ($292.88)"
     },
     {
      "ok": false,
-     "text": "RSI 48, falling"
+     "text": "RSI 39, falling"
     },
     {
      "ok": true,
@@ -1346,11 +1490,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.1x down-day volume"
+     "text": "up-day volume 1.2x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 10.1 pts over 3 months"
+     "text": "beating S&P 500 by 10.5 pts over 3 months"
     }
    ],
    "weekly": {
@@ -1371,7 +1515,7 @@
     "cash_conversion": -1.623632054062232,
     "eps_cagr": -0.6270184317006589,
     "rev_cagr2": 0.036134578158806496,
-    "pe": 129.2970711297071,
+    "pe": 124.61715481171547,
     "interest_cover": 0.10571687840290381,
     "current_ratio": 1.0653018751725456,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -1388,7 +1532,7 @@
     "Only -162% of reported profit turned into free cash flow over 3 years.",
     "Interest cover only 0.1x: debt costs are heavy.",
     "Paying out 336% of free cash flow in buybacks and dividends: funded by debt or cash reserves.",
-    "Altman Z-Score 2.60 is in the grey zone (1.81 to 2.99)."
+    "Altman Z-Score 2.54 is in the grey zone (1.81 to 2.99)."
    ],
    "bear_score": 3,
    "bear_signs": [
@@ -1402,7 +1546,7 @@
     "beneish": -2.930016416603866,
     "piotroski": 8,
     "piotroski_of": 9,
-    "altman": 2.6036922161488145,
+    "altman": 2.541516651910899,
     "altman_zone": "grey",
     "accruals": -0.10085414607879245
    },
@@ -1457,16 +1601,16 @@
    "why": [
     "fails fundamentals: free cash flow not consistently positive; not cheap enough vs base-case value; share count rising (dilution); cash conversion only 38% of profit; possible earnings manipulation (Beneish M-Score -0.18)"
    ],
-   "price": 315.24,
+   "price": 296.76,
    "score": "1",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($423.48)"
+     "text": "price below 200-day average ($423.51)"
     },
     {
      "ok": true,
-     "text": "RSI 50, recovering from 34"
+     "text": "RSI 46, recovering from 34"
     },
     {
      "ok": false,
@@ -1478,7 +1622,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 27.4 pts over 3 months"
+     "text": "lagging S&P 500 by 25.9 pts over 3 months"
     }
    ],
    "weekly": {
@@ -1499,7 +1643,7 @@
     "cash_conversion": 0.38126485972420354,
     "eps_cagr": null,
     "rev_cagr2": 0.4300756457960768,
-    "pe": 12.983525535420098,
+    "pe": 12.222405271828665,
     "interest_cover": 26.98787878787879,
     "current_ratio": 1.3287735849056603,
     "growth_quality": null,
@@ -1529,7 +1673,7 @@
     "beneish": -0.18107594106683506,
     "piotroski": 7,
     "piotroski_of": 9,
-    "altman": 17.619839881304152,
+    "altman": 16.7699891708779,
     "altman_zone": "safe",
     "accruals": 0.39442988910024046
    },
@@ -1538,20 +1682,20 @@
     "bias": "bearish",
     "expiry": "2027-04-16",
     "legs": [
-     "Buy 2027-04-16 $320 put @ $60.50",
-     "Sell 2027-04-16 $190 put @ $4.53"
+     "Buy 2027-04-16 $300 put @ $55.57",
+     "Sell 2027-04-16 $180 put @ $5.88"
     ],
-    "max_loss": 55.97,
-    "max_gain": 74.03,
-    "gain_at_target": 74.03,
-    "breakeven": 264.03,
-    "target": 189.144,
-    "iv": 0.7721,
-    "reward_risk": 1.3226728604609612,
+    "max_loss": 49.69,
+    "max_gain": 70.31,
+    "gain_at_target": 70.31,
+    "breakeven": 250.31,
+    "target": 178.05599999999998,
+    "iv": 0.7412,
+    "reward_risk": 1.4149728315556451,
     "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
     "meets_rule": false,
     "contracts": 0,
-    "risk_budget": 1490.0371499999999,
+    "risk_budget": 1489.17615,
     "max_loss_total": 0.0
    },
    "trig": {
@@ -1569,7 +1713,7 @@
     "name": "WATCH",
     "icon": "\ud83d\udc40",
     "action": "No trade yet. Check again when it changes tier.",
-    "strength": 7.3,
+    "strength": 7.4,
     "reason": "bad accounts, chart still rising: wait"
    }
   },
@@ -1600,16 +1744,16 @@
    "why": [
     "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; cash conversion only -31% of profit"
    ],
-   "price": 99.33,
+   "price": 96.86,
    "score": "2",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($149.40)"
+     "text": "price below 200-day average ($149.16)"
     },
     {
      "ok": true,
-     "text": "RSI 39, recovering from 32"
+     "text": "RSI 37, recovering from 32"
     },
     {
      "ok": true,
@@ -1617,11 +1761,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 0.9x down-day volume"
+     "text": "up-day volume 0.8x down-day volume"
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 30.7 pts over 3 months"
+     "text": "lagging S&P 500 by 27.6 pts over 3 months"
     }
    ],
    "weekly": {
@@ -1642,7 +1786,7 @@
     "cash_conversion": -0.3068480136010201,
     "eps_cagr": 0.2535663410560174,
     "rev_cagr2": 0.12775115249721636,
-    "pe": 17.037735849056602,
+    "pe": 16.614065180102916,
     "interest_cover": 4.480539247662535,
     "current_ratio": 1.1150033521693323,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -1680,21 +1824,21 @@
     "bias": "bearish",
     "expiry": "2027-04-16",
     "legs": [
-     "Buy 2027-04-16 $100 put @ $17.36",
-     "Sell 2027-04-16 $75 put @ $5.59"
+     "Buy 2027-04-16 $97.5 put @ $17.02",
+     "Sell 2027-04-16 $75 put @ $6.48"
     ],
-    "max_loss": 11.77,
-    "max_gain": 13.23,
-    "gain_at_target": 13.23,
-    "breakeven": 88.23,
-    "target": 74.4975,
-    "iv": 0.7488,
-    "reward_risk": 1.1240441801189465,
+    "max_loss": 10.54,
+    "max_gain": 11.96,
+    "gain_at_target": 11.96,
+    "breakeven": 86.96000000000001,
+    "target": 72.645,
+    "iv": 0.7294,
+    "reward_risk": 1.1347248576850097,
     "why": "bearish setup (3 warning signs): defined-risk put spread, never a short sale",
     "meets_rule": false,
     "contracts": 1,
-    "risk_budget": 1490.0371499999999,
-    "max_loss_total": 1177.0
+    "risk_budget": 1489.17615,
+    "max_loss_total": 1054.0
    },
    "trig": {
     "fired": false,
@@ -1712,130 +1856,6 @@
     "icon": "\ud83d\udc40",
     "action": "No trade yet. Check again when it changes tier.",
     "strength": 7.1,
-    "reason": "bad accounts, chart still rising: wait"
-   }
-  },
-  {
-   "ticker": "KMI",
-   "name": "KINDER MORGAN, INC.",
-   "signal": "GREY",
-   "strong": false,
-   "stars": 0,
-   "smart": {
-    "cluster": false,
-    "buyers": 1,
-    "total": 14994200.0,
-    "buyers_detail": [
-     {
-      "owner": "Kinder Richard D",
-      "role": "Executive Chairman, Director, 10% owner",
-      "value": 14994200.0,
-      "last": "2026-11-06"
-     }
-    ],
-    "activist": null,
-    "confirms": false,
-    "text": "1 insider bought $14,994,200 in 90 days: Kinder Richard D (Executive Chairman, Director, 10% owner) $14,994,200"
-   },
-   "holding": false,
-   "source": "scan",
-   "why": [
-    "fails fundamentals: not cheap enough vs base-case value; return on capital only 6%; Altman Z-Score 1.32: financial distress zone"
-   ],
-   "price": 32.925,
-   "score": "3",
-   "checks": [
-    {
-     "ok": true,
-     "text": "price above 200-day average ($31.78), just crossed back above"
-    },
-    {
-     "ok": false,
-     "text": "RSI 56, falling"
-    },
-    {
-     "ok": true,
-     "text": "MACD crossed up"
-    },
-    {
-     "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
-    },
-    {
-     "ok": true,
-     "text": "beating S&P 500 by 11.5 pts over 3 months"
-    }
-   ],
-   "weekly": {
-    "confirms": true,
-    "down": false,
-    "text": "above 30-week average, 30-week average rising, weekly MACD positive"
-   },
-   "options": "",
-   "value": {
-    "bear": 3.842383664719383,
-    "base": 4.091326846086712,
-    "bull": 4.343574635209056
-   },
-   "quality": {
-    "score": 3,
-    "score_of": 6,
-    "roic": 0.059260227532495185,
-    "cash_conversion": 1.2495037220843672,
-    "eps_cagr": 0.1368609546416304,
-    "rev_cagr2": 0.050970472035187786,
-    "pe": 24.032846715328464,
-    "interest_cover": 2.6085035891772503,
-    "current_ratio": 0.6372049976862564,
-    "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
-    "checks": {
-     "Return on capital >= 10%": false,
-     "Cash conversion >= 70%": true,
-     "EPS growing with revenue": true,
-     "Interest cover >= 3x": false,
-     "Current ratio >= 1": false,
-     "Retained earnings growing": true
-    }
-   },
-   "flags": [
-    "Debt is 9.5x average free cash flow.",
-    "Bear case is below today's price - the thesis depends on growth continuing.",
-    "Interest cover only 2.6x: debt costs are heavy.",
-    "Current ratio 0.64: short-term debts exceed short-term assets."
-   ],
-   "bear_score": 3,
-   "bear_signs": [
-    "retained earnings negative or shrinking",
-    "stretched finances (interest cover or current ratio)",
-    "bankruptcy-risk zone (Altman Z 1.32)"
-   ],
-   "bear_stars": 0,
-   "bear_wait": true,
-   "forensic": {
-    "beneish": -2.542838582954444,
-    "piotroski": 8,
-    "piotroski_of": 8,
-    "altman": 1.3150531162621482,
-    "altman_zone": "distress",
-    "accruals": -0.03969338559189761
-   },
-   "option_idea": null,
-   "trig": {
-    "fired": false,
-    "strong": false,
-    "score": 0,
-    "fresh": false,
-    "events": [],
-    "keys": [],
-    "text": "no warning filings in 365 days"
-   },
-   "catalyst": false,
-   "rank": {
-    "tier": 6,
-    "name": "WATCH",
-    "icon": "\ud83d\udc40",
-    "action": "No trade yet. Check again when it changes tier.",
-    "strength": 6,
     "reason": "bad accounts, chart still rising: wait"
    }
   },
@@ -1859,16 +1879,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value; earnings per share not growing; possible earnings manipulation (Beneish M-Score -1.57)"
    ],
-   "price": 323.145,
+   "price": 320.89,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($267.84)"
+     "text": "price above 200-day average ($268.35)"
     },
     {
      "ok": false,
-     "text": "RSI 63, falling"
+     "text": "RSI 61, falling"
     },
     {
      "ok": true,
@@ -1880,7 +1900,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 20.7 pts over 3 months"
+     "text": "beating S&P 500 by 23.3 pts over 3 months"
     }
    ],
    "weekly": {
@@ -1901,7 +1921,7 @@
     "cash_conversion": 0.6452905811623246,
     "eps_cagr": -0.23020554882940003,
     "rev_cagr2": -0.010301169233649876,
-    "pe": 13.391835888934935,
+    "pe": 13.298383754662247,
     "interest_cover": 9.611814345991561,
     "current_ratio": 0.9427987742594485,
     "growth_quality": "EPS and revenue growing together",
@@ -1932,7 +1952,7 @@
     "beneish": -1.5748813690670835,
     "piotroski": 7,
     "piotroski_of": 8,
-    "altman": 2.6247925752147485,
+    "altman": 2.6162284475282758,
     "altman_zone": "grey",
     "accruals": -0.004556354916067146
    },
@@ -1976,16 +1996,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; free cash flow not consistently positive; no price or no valuation; return on capital only -37%; weak financial health (Piotroski 2/9)"
    ],
-   "price": 250.43,
+   "price": 238.63,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($112.15)"
+     "text": "price above 200-day average ($113.08)"
     },
     {
      "ok": false,
-     "text": "RSI 58, falling"
+     "text": "RSI 52, falling"
     },
     {
      "ok": true,
@@ -1993,11 +2013,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
+     "text": "up-day volume 1.1x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 87.6 pts over 3 months"
+     "text": "beating S&P 500 by 73.5 pts over 3 months"
     }
    ],
    "weekly": {
@@ -2049,7 +2069,7 @@
     "beneish": -3.500808484403872,
     "piotroski": 2,
     "piotroski_of": 9,
-    "altman": 16.446981108484838,
+    "altman": 15.700202366619326,
     "altman_zone": "safe",
     "accruals": -0.07167673716012085
    },
@@ -2093,16 +2113,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value; cash conversion only 43% of profit"
    ],
-   "price": 336.31,
-   "score": "4",
+   "price": 326.52,
+   "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($286.03)"
+     "text": "price above 200-day average ($286.12)"
     },
     {
-     "ok": true,
-     "text": "RSI 61, rising"
+     "ok": false,
+     "text": "RSI 54, falling"
     },
     {
      "ok": true,
@@ -2114,7 +2134,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 34.8 pts over 3 months"
+     "text": "beating S&P 500 by 34.0 pts over 3 months"
     }
    ],
    "weekly": {
@@ -2135,7 +2155,7 @@
     "cash_conversion": 0.43123727663424566,
     "eps_cagr": 0.5728480632632431,
     "rev_cagr2": 0.135908345679427,
-    "pe": 21.54452274183216,
+    "pe": 20.91736066623959,
     "interest_cover": 4.949596774193548,
     "current_ratio": 0.18340937370385732,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -2166,7 +2186,7 @@
     "beneish": -2.8786788154465874,
     "piotroski": 8,
     "piotroski_of": 9,
-    "altman": 2.497993443735434,
+    "altman": 2.446693768845398,
     "altman_zone": "grey",
     "accruals": -0.0558400792995209
    },
@@ -2210,16 +2230,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; free cash flow not consistently positive; no price or no valuation; return on capital only -13%; cash conversion only -61% of profit; weak financial health (Piotroski 2/8)"
    ],
-   "price": 45.82,
+   "price": 43.24,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($33.79)"
+     "text": "price above 200-day average ($33.86)"
     },
     {
      "ok": false,
-     "text": "RSI 66, falling"
+     "text": "RSI 54, falling"
     },
     {
      "ok": false,
@@ -2227,11 +2247,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.1x down-day volume"
+     "text": "up-day volume 1.0x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 16.1 pts over 3 months"
+     "text": "beating S&P 500 by 13.6 pts over 3 months"
     }
    ],
    "weekly": {
@@ -2283,7 +2303,7 @@
     "beneish": -3.216712855811344,
     "piotroski": 2,
     "piotroski_of": 8,
-    "altman": 46.43254624712182,
+    "altman": 43.85227529056666,
     "altman_zone": "safe",
     "accruals": 0.08085287619978669
    },
@@ -2327,7 +2347,7 @@
    "why": [
     "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; return on capital only 6%; cash conversion only -29% of profit; Altman Z-Score 0.97: financial distress zone"
    ],
-   "price": 94.53,
+   "price": 93.97,
    "score": "4",
    "checks": [
     {
@@ -2336,7 +2356,7 @@
     },
     {
      "ok": false,
-     "text": "RSI 55, falling"
+     "text": "RSI 52, falling"
     },
     {
      "ok": true,
@@ -2344,11 +2364,11 @@
     },
     {
      "ok": true,
-     "text": "up-day volume 1.4x down-day volume"
+     "text": "up-day volume 1.5x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 12.8 pts over 3 months"
+     "text": "beating S&P 500 by 16.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -2369,7 +2389,7 @@
     "cash_conversion": -0.28652303821355557,
     "eps_cagr": 0.040611804746032876,
     "rev_cagr2": 0.08179332536126438,
-    "pe": 24.11479591836735,
+    "pe": 23.971938775510203,
     "interest_cover": 2.7061664190193166,
     "current_ratio": 0.646435338702037,
     "growth_quality": "EPS and revenue growing together",
@@ -2399,7 +2419,7 @@
     "beneish": null,
     "piotroski": 4,
     "piotroski_of": 8,
-    "altman": 0.9700006423563264,
+    "altman": 0.9668118153685725,
     "altman_zone": "distress",
     "accruals": -0.03629777334662679
    },
@@ -2448,22 +2468,22 @@
    "holding": false,
    "source": "scan",
    "why": [
-    "fails fundamentals: not cheap enough vs base-case value; Altman Z-Score -3.72: financial distress zone"
+    "fails fundamentals: not cheap enough vs base-case value; Altman Z-Score -3.80: financial distress zone"
    ],
-   "price": 327.17,
-   "score": "3",
+   "price": 321.91,
+   "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($281.40)"
+     "text": "price above 200-day average ($281.95)"
     },
     {
      "ok": false,
-     "text": "RSI 58, falling"
+     "text": "RSI 53, falling"
     },
     {
-     "ok": true,
-     "text": "MACD crossed up"
+     "ok": false,
+     "text": "MACD momentum fading"
     },
     {
      "ok": false,
@@ -2471,7 +2491,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 17.7 pts over 3 months"
+     "text": "beating S&P 500 by 18.0 pts over 3 months"
     }
    ],
    "weekly": {
@@ -2514,7 +2534,7 @@
    "bear_signs": [
     "retained earnings negative or shrinking",
     "stretched finances (interest cover or current ratio)",
-    "bankruptcy-risk zone (Altman Z -3.72)"
+    "bankruptcy-risk zone (Altman Z -3.80)"
    ],
    "bear_stars": 0,
    "bear_wait": true,
@@ -2522,7 +2542,7 @@
     "beneish": null,
     "piotroski": 6,
     "piotroski_of": 6,
-    "altman": -3.7186169025387397,
+    "altman": -3.8036813547096546,
     "altman_zone": "distress",
     "accruals": null
    },
@@ -2595,19 +2615,19 @@
    "holding": true,
    "source": "holding",
    "why": [
-    "no exit signal; +5.1% vs your entry $342.26",
+    "no exit signal; +3.4% vs your entry $342.26",
     "smart money is buying: watch closely"
    ],
-   "price": 359.62,
+   "price": 354.05,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($319.90), just crossed back above"
+     "text": "price above 200-day average ($319.95)"
     },
     {
      "ok": false,
-     "text": "RSI 63, falling"
+     "text": "RSI 58, falling"
     },
     {
      "ok": true,
@@ -2615,11 +2635,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 0.8x down-day volume"
+     "text": "up-day volume 0.9x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 19.3 pts over 3 months"
+     "text": "beating S&P 500 by 19.8 pts over 3 months"
     }
    ],
    "weekly": {
@@ -2640,7 +2660,7 @@
     "cash_conversion": 1.1658489263660616,
     "eps_cagr": 0.29763199608011326,
     "rev_cagr2": 0.22925992579395404,
-    "pe": 14.678367346938776,
+    "pe": 14.451020408163266,
     "interest_cover": 7.84586955350062,
     "current_ratio": 2.832157056937226,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -2665,7 +2685,7 @@
     "beneish": -2.432095694277972,
     "piotroski": 8,
     "piotroski_of": 9,
-    "altman": 3.4017484757956615,
+    "altman": 3.3759975492106222,
     "altman_zone": "safe",
     "accruals": -0.030308472070536874
    },
@@ -2722,16 +2742,16 @@
    "why": [
     "fails fundamentals: neither FCF improving nor debt falling; not cheap enough vs base-case value; return on capital only 8%; earnings per share not growing"
    ],
-   "price": 73.285,
-   "score": "4",
+   "price": 71.175,
+   "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($71.96), just crossed back above"
+     "text": "price below 200-day average ($71.96)"
     },
     {
-     "ok": true,
-     "text": "RSI 61, rising"
+     "ok": false,
+     "text": "RSI 53, falling"
     },
     {
      "ok": true,
@@ -2743,13 +2763,13 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 5.5 pts over 3 months"
+     "text": "beating S&P 500 by 5.4 pts over 3 months"
     }
    ],
    "weekly": {
     "confirms": false,
-    "down": false,
-    "text": "above 30-week average, 30-week average falling, weekly MACD negative"
+    "down": true,
+    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
    },
    "options": "",
    "value": {
@@ -2764,7 +2784,7 @@
     "cash_conversion": 0.8511593118922962,
     "eps_cagr": -0.09276413040658327,
     "rev_cagr2": 0.04672186457379435,
-    "pe": 34.245327102803735,
+    "pe": 33.25934579439252,
     "interest_cover": 2.909847434119279,
     "current_ratio": 0.5312807075008189,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -2838,16 +2858,16 @@
    "why": [
     "passes the screen, but the exit rules would sell it at once: debt up more than 20% in two years: don't buy"
    ],
-   "price": 208.19,
+   "price": 204.36,
    "score": "0",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($244.10)"
+     "text": "price below 200-day average ($243.83)"
     },
     {
      "ok": false,
-     "text": "RSI 33, falling"
+     "text": "RSI 31, falling"
     },
     {
      "ok": false,
@@ -2855,11 +2875,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 0.8x down-day volume"
+     "text": "up-day volume 0.6x down-day volume"
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 12.1 pts over 3 months"
+     "text": "lagging S&P 500 by 11.3 pts over 3 months"
     }
    ],
    "weekly": {
@@ -2867,7 +2887,7 @@
     "down": true,
     "text": "below 30-week average, 30-week average falling, weekly MACD negative"
    },
-   "options": "Implied vol 55% vs recent actual 34%: options look expensive; selling puts or spreads fits.",
+   "options": "Implied vol 44% vs recent actual 34%: options fairly priced.",
    "value": {
     "bear": 306.81614774384997,
     "base": 412.4115484207113,
@@ -2880,7 +2900,7 @@
     "cash_conversion": 1.361463737719395,
     "eps_cagr": 0.1886376908325269,
     "rev_cagr2": 0.10663365867426688,
-    "pe": 12.466467065868263,
+    "pe": 12.237125748502995,
     "interest_cover": 33.10266159695818,
     "current_ratio": 0.9963725490196078,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -2909,7 +2929,7 @@
     "beneish": -2.84171879619779,
     "piotroski": 7,
     "piotroski_of": 9,
-    "altman": 6.915335012510518,
+    "altman": 6.860433988619733,
     "altman_zone": "safe",
     "accruals": -0.09714362254294612
    },
@@ -2971,16 +2991,16 @@
    "why": [
     "fails fundamentals: neither FCF improving nor debt falling; not cheap enough vs base-case value; return on capital only 3%; earnings per share not growing"
    ],
-   "price": 83.735,
+   "price": 82.07,
    "score": "1",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($88.77)"
+     "text": "price below 200-day average ($88.81)"
     },
     {
      "ok": false,
-     "text": "RSI 47, falling"
+     "text": "RSI 43, falling"
     },
     {
      "ok": true,
@@ -2992,7 +3012,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 7.3 pts over 3 months"
+     "text": "lagging S&P 500 by 5.0 pts over 3 months"
     }
    ],
    "weekly": {
@@ -3013,7 +3033,7 @@
     "cash_conversion": 1.6656254244193942,
     "eps_cagr": -0.5364941073521072,
     "rev_cagr2": 0.06009213544342318,
-    "pe": 60.24100719424461,
+    "pe": 59.0431654676259,
     "interest_cover": 1.4940686117345303,
     "current_ratio": 0.8423984124836513,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -3043,7 +3063,7 @@
     "beneish": -2.5856121617719654,
     "piotroski": 7,
     "piotroski_of": 9,
-    "altman": 2.2766655108755227,
+    "altman": 2.269538448076627,
     "altman_zone": "grey",
     "accruals": -0.03501113954924786
    },
@@ -3105,16 +3125,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; free cash flow not consistently positive; no price or no valuation; return on capital only -1%"
    ],
-   "price": 57.545,
+   "price": 53.25,
    "score": "1",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($88.24)"
+     "text": "price below 200-day average ($88.27)"
     },
     {
      "ok": true,
-     "text": "RSI 43, recovering from 28"
+     "text": "RSI 39, recovering from 28"
     },
     {
      "ok": false,
@@ -3126,7 +3146,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 38.4 pts over 3 months"
+     "text": "lagging S&P 500 by 40.5 pts over 3 months"
     }
    ],
    "weekly": {
@@ -3230,18 +3250,18 @@
    "holding": false,
    "source": "scan",
    "why": [
-    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; return on capital only 6%; earnings per share not growing; Altman Z-Score 1.15: financial distress zone"
+    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; return on capital only 6%; earnings per share not growing; Altman Z-Score 1.13: financial distress zone"
    ],
-   "price": 84.92,
+   "price": 82.425,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price below 200-day average ($85.63)"
+     "text": "price below 200-day average ($85.58)"
     },
     {
      "ok": false,
-     "text": "RSI 51, falling"
+     "text": "RSI 40, falling"
     },
     {
      "ok": true,
@@ -3253,13 +3273,13 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 7.9 pts over 3 months"
+     "text": "beating S&P 500 by 8.6 pts over 3 months"
     }
    ],
    "weekly": {
     "confirms": false,
     "down": false,
-    "text": "above 30-week average, 30-week average falling, weekly MACD positive"
+    "text": "below 30-week average, 30-week average falling, weekly MACD positive"
    },
    "options": "",
    "value": {
@@ -3274,7 +3294,7 @@
     "cash_conversion": null,
     "eps_cagr": -0.0425728922436619,
     "rev_cagr2": 0.019962048629830864,
-    "pe": 25.733333333333334,
+    "pe": 24.977272727272727,
     "interest_cover": 2.365038560411311,
     "current_ratio": 0.5953455756672656,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -3295,7 +3315,7 @@
    "bear_score": 2,
    "bear_signs": [
     "stretched finances (interest cover or current ratio)",
-    "bankruptcy-risk zone (Altman Z 1.15)"
+    "bankruptcy-risk zone (Altman Z 1.13)"
    ],
    "bear_stars": 0,
    "bear_wait": false,
@@ -3303,7 +3323,7 @@
     "beneish": -2.4383071340317546,
     "piotroski": 4,
     "piotroski_of": 8,
-    "altman": 1.1500856831678545,
+    "altman": 1.1288900745191763,
     "altman_zone": "distress",
     "accruals": -0.028049098333188537
    },
@@ -3358,16 +3378,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; earnings per share not growing"
    ],
-   "price": 35.26,
+   "price": 34.09,
    "score": "2",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($41.50)"
+     "text": "price below 200-day average ($41.37)"
     },
     {
      "ok": true,
-     "text": "RSI 47, recovering from 32"
+     "text": "RSI 42, recovering from 32"
     },
     {
      "ok": false,
@@ -3379,7 +3399,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 1.6 pts over 3 months"
+     "text": "beating S&P 500 by 1.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -3400,7 +3420,7 @@
     "cash_conversion": 1.0034921426789722,
     "eps_cagr": -0.2496649541936965,
     "rev_cagr2": -0.049551330590384524,
-    "pe": 8.395238095238094,
+    "pe": 8.116666666666667,
     "interest_cover": null,
     "current_ratio": 1.9608671395552721,
     "growth_quality": "EPS and revenue growing together",
@@ -3491,16 +3511,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value"
    ],
-   "price": 292.53,
+   "price": 279.45,
    "score": "4",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($252.26)"
+     "text": "price above 200-day average ($252.81)"
     },
     {
      "ok": true,
-     "text": "RSI 50, recovering from 32"
+     "text": "RSI 45, recovering from 32"
     },
     {
      "ok": true,
@@ -3512,13 +3532,13 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 7.1 pts over 3 months"
+     "text": "lagging S&P 500 by 7.3 pts over 3 months"
     }
    ],
    "weekly": {
     "confirms": false,
     "down": false,
-    "text": "above 30-week average, 30-week average rising, weekly MACD negative"
+    "text": "below 30-week average, 30-week average rising, weekly MACD negative"
    },
    "options": "",
    "value": {
@@ -3563,7 +3583,7 @@
     "beneish": -3.5469630079461045,
     "piotroski": 6,
     "piotroski_of": 9,
-    "altman": 6.930062754604714,
+    "altman": 6.562623706262039,
     "altman_zone": "safe",
     "accruals": -0.2811292673691087
    },
@@ -3618,16 +3638,16 @@
    "why": [
     "fails fundamentals: neither FCF improving nor debt falling; not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 291.5,
+   "price": 292.98,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($244.07)"
+     "text": "price above 200-day average ($244.43)"
     },
     {
      "ok": true,
-     "text": "RSI 54, rising"
+     "text": "RSI 56, rising"
     },
     {
      "ok": false,
@@ -3635,11 +3655,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
+     "text": "up-day volume 1.1x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 19.2 pts over 3 months"
+     "text": "beating S&P 500 by 22.3 pts over 3 months"
     }
    ],
    "weekly": {
@@ -3660,7 +3680,7 @@
     "cash_conversion": 4.31734869454627,
     "eps_cagr": -0.06852425752275793,
     "rev_cagr2": 0.061113532053019615,
-    "pe": 123.51694915254238,
+    "pe": 124.14406779661019,
     "interest_cover": 5.210853784998272,
     "current_ratio": 0.6713483794959458,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -3733,16 +3753,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value"
    ],
-   "price": 246.42,
+   "price": 234.625,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($184.38)"
+     "text": "price above 200-day average ($185.10)"
     },
     {
      "ok": false,
-     "text": "RSI 53, falling"
+     "text": "RSI 48, falling"
     },
     {
      "ok": true,
@@ -3750,11 +3770,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 0.9x down-day volume"
+     "text": "up-day volume 1.0x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 22.2 pts over 3 months"
+     "text": "beating S&P 500 by 21.2 pts over 3 months"
     }
    ],
    "weekly": {
@@ -3805,7 +3825,7 @@
     "beneish": -2.969757717650375,
     "piotroski": 4,
     "piotroski_of": 9,
-    "altman": 22.94049407603769,
+    "altman": 21.868038574977,
     "altman_zone": "safe",
     "accruals": -0.17938422282866479
    },
@@ -3849,16 +3869,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 49.69,
+   "price": 48.19,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($46.97)"
+     "text": "price above 200-day average ($47.00)"
     },
     {
      "ok": false,
-     "text": "RSI 43, falling"
+     "text": "RSI 36, falling"
     },
     {
      "ok": true,
@@ -3870,13 +3890,13 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 5.7 pts over 3 months"
+     "text": "beating S&P 500 by 6.4 pts over 3 months"
     }
    ],
    "weekly": {
     "confirms": false,
     "down": false,
-    "text": "above 30-week average, 30-week average rising, weekly MACD negative"
+    "text": "below 30-week average, 30-week average rising, weekly MACD negative"
    },
    "options": "",
    "value": {
@@ -3891,7 +3911,7 @@
     "cash_conversion": 0.7665303680063827,
     "eps_cagr": -0.08013378899220014,
     "rev_cagr2": -0.019463480535991118,
-    "pe": 32.26623376623376,
+    "pe": 31.29220779220779,
     "interest_cover": 5.356635071090047,
     "current_ratio": 0.8139163740823492,
     "growth_quality": "EPS and revenue growing together",
@@ -3921,7 +3941,7 @@
     "beneish": -2.6826042573778848,
     "piotroski": 5,
     "piotroski_of": 8,
-    "altman": 2.816131170272216,
+    "altman": 2.760902155135593,
     "altman_zone": "grey",
     "accruals": -0.03988617171413368
    },
@@ -3965,16 +3985,16 @@
    "why": [
     "fails fundamentals: free cash flow not consistently positive; no price or no valuation; return on capital only 5%; cash conversion only -35% of profit"
    ],
-   "price": 129.76,
+   "price": 129.075,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($123.45)"
+     "text": "price above 200-day average ($123.47)"
     },
     {
      "ok": false,
-     "text": "RSI 54, falling"
+     "text": "RSI 51, falling"
     },
     {
      "ok": false,
@@ -3986,7 +4006,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 13.8 pts over 3 months"
+     "text": "beating S&P 500 by 16.7 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4007,7 +4027,7 @@
     "cash_conversion": -0.35449606746128276,
     "eps_cagr": 0.33509770268179784,
     "rev_cagr2": 0.05212214593848019,
-    "pe": 20.56418383518225,
+    "pe": 20.45562599049128,
     "interest_cover": 2.3736929003852505,
     "current_ratio": 0.5517650971634912,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -4078,18 +4098,18 @@
    "holding": false,
    "source": "scan",
    "why": [
-    "fundamentals pass, only 2/5 technical confirmations: wait"
+    "fundamentals pass, only 1/5 technical confirmations: wait"
    ],
-   "price": 259.72,
-   "score": "2",
+   "price": 248.15,
+   "score": "1",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($260.00)"
+     "text": "price below 200-day average ($260.23)"
     },
     {
-     "ok": true,
-     "text": "RSI 52, rising"
+     "ok": false,
+     "text": "RSI 45, falling"
     },
     {
      "ok": true,
@@ -4101,7 +4121,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 1.8 pts over 3 months"
+     "text": "lagging S&P 500 by 3.8 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4109,7 +4129,7 @@
     "down": false,
     "text": "below 30-week average, 30-week average rising, weekly MACD negative"
    },
-   "options": "Implied vol 47% vs recent actual 63%: options look cheap; buying long-dated calls fits.",
+   "options": "Implied vol 49% vs recent actual 64%: options look cheap; buying long-dated calls fits.",
    "value": {
     "bear": 299.34018137033297,
     "base": 417.24758964900445,
@@ -4122,7 +4142,7 @@
     "cash_conversion": 2.190375939849624,
     "eps_cagr": 0.3592121347010717,
     "rev_cagr2": 0.07122326207111196,
-    "pe": 26.475025484199797,
+    "pe": 25.295616717635067,
     "interest_cover": 6.25752508361204,
     "current_ratio": 0.7323647715675091,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -4203,16 +4223,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value"
    ],
-   "price": 282.57,
+   "price": 271.98,
    "score": "1",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($334.93)"
+     "text": "price below 200-day average ($334.73)"
     },
     {
      "ok": true,
-     "text": "RSI 44, recovering from 28"
+     "text": "RSI 39, recovering from 28"
     },
     {
      "ok": false,
@@ -4220,11 +4240,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
+     "text": "up-day volume 1.1x down-day volume"
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 10.8 pts over 3 months"
+     "text": "lagging S&P 500 by 11.9 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4245,7 +4265,7 @@
     "cash_conversion": 0.7041390733885907,
     "eps_cagr": 0.3652080806412903,
     "rev_cagr2": 0.14476526748864993,
-    "pe": 26.13968547641073,
+    "pe": 25.16003700277521,
     "interest_cover": 175.32472826086956,
     "current_ratio": 2.005333592875566,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -4271,7 +4291,7 @@
     "beneish": -2.6863413644778524,
     "piotroski": 7,
     "piotroski_of": 9,
-    "altman": 13.880815603084667,
+    "altman": 13.44913497469608,
     "altman_zone": "safe",
     "accruals": -0.06225126418290314
    },
@@ -4326,12 +4346,12 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value"
    ],
-   "price": 475.96,
+   "price": 477.12,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($441.10)"
+     "text": "price above 200-day average ($440.79)"
     },
     {
      "ok": true,
@@ -4347,7 +4367,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 17.4 pts over 3 months"
+     "text": "beating S&P 500 by 19.7 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4368,7 +4388,7 @@
     "cash_conversion": 1.013043967165186,
     "eps_cagr": 0.22205181902904525,
     "rev_cagr2": 0.07872600637189198,
-    "pe": 16.800564772326155,
+    "pe": 16.84151076597247,
     "interest_cover": null,
     "current_ratio": 0.9653211009174312,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -4442,16 +4462,16 @@
    "why": [
     "fails fundamentals: free cash flow not consistently positive; no price or no valuation"
    ],
-   "price": 139.3,
-   "score": "3",
+   "price": 133.64,
+   "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price below 200-day average ($142.26)"
+     "text": "price below 200-day average ($142.21)"
     },
     {
      "ok": false,
-     "text": "RSI 48, falling"
+     "text": "RSI 42, falling"
     },
     {
      "ok": true,
@@ -4459,11 +4479,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.1x down-day volume"
+     "text": "up-day volume 1.0x down-day volume"
     },
     {
-     "ok": true,
-     "text": "beating S&P 500 by 1.9 pts over 3 months"
+     "ok": false,
+     "text": "lagging S&P 500 by 0.6 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4484,7 +4504,7 @@
     "cash_conversion": null,
     "eps_cagr": 0.36277028773849374,
     "rev_cagr2": 0.05747187947486232,
-    "pe": 29.764957264957268,
+    "pe": 28.555555555555554,
     "interest_cover": null,
     "current_ratio": 0.9039399334313801,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -4556,16 +4576,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value"
    ],
-   "price": 520.07,
+   "price": 508.21,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($497.43)"
+     "text": "price above 200-day average ($497.47)"
     },
     {
      "ok": false,
-     "text": "RSI 53, falling"
+     "text": "RSI 44, falling"
     },
     {
      "ok": true,
@@ -4573,11 +4593,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 0.8x down-day volume"
+     "text": "up-day volume 0.9x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 17.2 pts over 3 months"
+     "text": "beating S&P 500 by 17.0 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4598,7 +4618,7 @@
     "cash_conversion": 0.7900010171905197,
     "eps_cagr": 0.07723943367215269,
     "rev_cagr2": 0.01708184019459269,
-    "pe": 35.5968514715948,
+    "pe": 34.78507871321013,
     "interest_cover": 34.9921568627451,
     "current_ratio": 0.8767601000131596,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -4628,7 +4648,7 @@
     "beneish": -2.6163889747264,
     "piotroski": 5,
     "piotroski_of": 8,
-    "altman": 4.102500595446773,
+    "altman": 4.031123681095512,
     "altman_zone": "safe",
     "accruals": -0.04135023118756139
    },
@@ -4672,16 +4692,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value; earnings per share not growing; possible earnings manipulation (Beneish M-Score 7.25)"
    ],
-   "price": 235.18,
+   "price": 228.32,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($217.44), just crossed back above"
+     "text": "price above 200-day average ($217.29), just crossed back above"
     },
     {
      "ok": false,
-     "text": "RSI 61, falling"
+     "text": "RSI 52, falling"
     },
     {
      "ok": true,
@@ -4689,11 +4709,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
+     "text": "up-day volume 0.9x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 24.5 pts over 3 months"
+     "text": "beating S&P 500 by 24.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4714,7 +4734,7 @@
     "cash_conversion": 1.008810985611848,
     "eps_cagr": -0.052515291560189525,
     "rev_cagr2": -0.0005268994074848488,
-    "pe": 19.846413502109705,
+    "pe": 19.267510548523205,
     "interest_cover": 6.818670248488918,
     "current_ratio": 1.0766582746750244,
     "growth_quality": "EPS and revenue growing together",
@@ -4743,7 +4763,7 @@
     "beneish": 7.25371198961122,
     "piotroski": 6,
     "piotroski_of": 9,
-    "altman": 3.198773069645858,
+    "altman": 3.1627923637561595,
     "altman_zone": "safe",
     "accruals": -0.06601813956358102
    },
@@ -4787,16 +4807,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 426.45,
+   "price": 421.37,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($366.81)"
+     "text": "price above 200-day average ($367.19)"
     },
     {
      "ok": false,
-     "text": "RSI 59, falling"
+     "text": "RSI 54, falling"
     },
     {
      "ok": false,
@@ -4808,7 +4828,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 33.9 pts over 3 months"
+     "text": "beating S&P 500 by 33.8 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4829,7 +4849,7 @@
     "cash_conversion": 0.908921702444472,
     "eps_cagr": -0.03346770574648128,
     "rev_cagr2": 0.05085145798131241,
-    "pe": 44.8422712933754,
+    "pe": 44.3080967402734,
     "interest_cover": 5.118665018541409,
     "current_ratio": 0.426768278161467,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -4903,16 +4923,16 @@
    "why": [
     "fails fundamentals: neither FCF improving nor debt falling; not cheap enough vs base-case value; return on capital only 6%; earnings per share not growing"
    ],
-   "price": 66.49,
+   "price": 65.37,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($60.72)"
+     "text": "price above 200-day average ($60.75)"
     },
     {
      "ok": false,
-     "text": "RSI 53, falling"
+     "text": "RSI 45, falling"
     },
     {
      "ok": false,
@@ -4924,7 +4944,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 11.5 pts over 3 months"
+     "text": "beating S&P 500 by 13.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -4945,7 +4965,7 @@
     "cash_conversion": 0.8618251393394892,
     "eps_cagr": -0.2774355063291498,
     "rev_cagr2": 0.03440643276590749,
-    "pe": 35.17989417989418,
+    "pe": 34.58730158730159,
     "interest_cover": 5.923205342237062,
     "current_ratio": 0.5923435784851812,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -4975,7 +4995,7 @@
     "beneish": -2.4181041934671437,
     "piotroski": 5,
     "piotroski_of": 9,
-    "altman": 2.402034952169718,
+    "altman": 2.3829048530382155,
     "altman_zone": "grey",
     "accruals": -0.02947479711967082
    },
@@ -5019,20 +5039,20 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value; return on capital only 7%; possible earnings manipulation (Beneish M-Score -1.62)"
    ],
-   "price": 153.9,
-   "score": "2",
+   "price": 145.18,
+   "score": "1",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($192.56)"
+     "text": "price below 200-day average ($192.88)"
     },
     {
      "ok": true,
-     "text": "RSI 47, recovering from 28"
+     "text": "RSI 43, recovering from 28"
     },
     {
-     "ok": true,
-     "text": "MACD crossed up"
+     "ok": false,
+     "text": "MACD momentum fading"
     },
     {
      "ok": false,
@@ -5040,7 +5060,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 28.0 pts over 3 months"
+     "text": "lagging S&P 500 by 30.8 pts over 3 months"
     }
    ],
    "weekly": {
@@ -5061,7 +5081,7 @@
     "cash_conversion": 4.493601033227662,
     "eps_cagr": null,
     "rev_cagr2": 0.2197722290330537,
-    "pe": 50.130293159609124,
+    "pe": 47.2899022801303,
     "interest_cover": 6.529615004935835,
     "current_ratio": 2.0060860114888994,
     "growth_quality": null,
@@ -5090,7 +5110,7 @@
     "beneish": -1.6215442207290003,
     "piotroski": 8,
     "piotroski_of": 9,
-    "altman": 10.89083404435408,
+    "altman": 10.32040312507466,
     "altman_zone": "safe",
     "accruals": 0.04328568268149062
    },
@@ -5134,16 +5154,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value; return on capital only -32%; weak financial health (Piotroski 3/9)"
    ],
-   "price": 349.7,
+   "price": 330.9,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($265.36), just crossed back above"
+     "text": "price above 200-day average ($266.15), just crossed back above"
     },
     {
      "ok": false,
-     "text": "RSI 56, falling"
+     "text": "RSI 52, falling"
     },
     {
      "ok": false,
@@ -5151,17 +5171,17 @@
     },
     {
      "ok": true,
-     "text": "up-day volume 1.4x down-day volume"
+     "text": "up-day volume 1.3x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 16.6 pts over 3 months"
+     "text": "beating S&P 500 by 15.8 pts over 3 months"
     }
    ],
    "weekly": {
-    "confirms": true,
+    "confirms": false,
     "down": false,
-    "text": "above 30-week average, 30-week average rising, weekly MACD positive"
+    "text": "above 30-week average, 30-week average rising, weekly MACD negative"
    },
    "options": "",
    "value": {
@@ -5206,7 +5226,7 @@
     "beneish": -3.1324477962261885,
     "piotroski": 3,
     "piotroski_of": 9,
-    "altman": 16.394456913517065,
+    "altman": 15.535799566221273,
     "altman_zone": "safe",
     "accruals": -0.15108694930440086
    },
@@ -5250,16 +5270,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value"
    ],
-   "price": 28.38,
+   "price": 28.06,
    "score": "4",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($26.42)"
+     "text": "price above 200-day average ($26.43)"
     },
     {
      "ok": true,
-     "text": "RSI 47, recovering from 34"
+     "text": "RSI 43, recovering from 34"
     },
     {
      "ok": true,
@@ -5271,7 +5291,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 8.3 pts over 3 months"
+     "text": "beating S&P 500 by 10.5 pts over 3 months"
     }
    ],
    "weekly": {
@@ -5292,7 +5312,7 @@
     "cash_conversion": 1.322638245633614,
     "eps_cagr": 0.9172051730776432,
     "rev_cagr2": 0.025091157826043764,
-    "pe": 20.867647058823525,
+    "pe": 20.632352941176467,
     "interest_cover": null,
     "current_ratio": 1.1599069868051048,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -5374,16 +5394,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 108.07,
+   "price": 104.18,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($100.45)"
+     "text": "price above 200-day average ($100.49)"
     },
     {
      "ok": false,
-     "text": "RSI 55, falling"
+     "text": "RSI 43, falling"
     },
     {
      "ok": false,
@@ -5395,7 +5415,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 13.7 pts over 3 months"
+     "text": "beating S&P 500 by 13.8 pts over 3 months"
     }
    ],
    "weekly": {
@@ -5416,7 +5436,7 @@
     "cash_conversion": 1.1646488212180746,
     "eps_cagr": -0.18288696252471615,
     "rev_cagr2": 0.023690931300365703,
-    "pe": 48.90045248868778,
+    "pe": 47.14027149321267,
     "interest_cover": 6.94729907773386,
     "current_ratio": 0.7585081769463505,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -5446,7 +5466,7 @@
     "beneish": -2.962684089238039,
     "piotroski": 8,
     "piotroski_of": 8,
-    "altman": 3.294376397156526,
+    "altman": 3.220352270693697,
     "altman_zone": "safe",
     "accruals": -0.08150029134442208
    },
@@ -5490,20 +5510,20 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value"
    ],
-   "price": 359.2,
-   "score": "3",
+   "price": 344.84,
+   "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($330.55), just crossed back above"
+     "text": "price above 200-day average ($330.50), just crossed back above"
     },
     {
      "ok": false,
-     "text": "RSI 56, falling"
+     "text": "RSI 46, falling"
     },
     {
-     "ok": true,
-     "text": "MACD crossed up"
+     "ok": false,
+     "text": "MACD below signal"
     },
     {
      "ok": false,
@@ -5511,7 +5531,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 17.5 pts over 3 months"
+     "text": "beating S&P 500 by 14.6 pts over 3 months"
     }
    ],
    "weekly": {
@@ -5532,7 +5552,7 @@
     "cash_conversion": 0.964915496092267,
     "eps_cagr": 0.05318051120840117,
     "rev_cagr2": 0.011267475198245114,
-    "pe": 35.00974658869396,
+    "pe": 33.61013645224171,
     "interest_cover": null,
     "current_ratio": 0.8680837535944973,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -5604,16 +5624,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value; cash conversion only 33% of profit; earnings per share not growing"
    ],
-   "price": 284.66,
-   "score": "4",
+   "price": 269.72,
+   "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($267.88), just crossed back above"
+     "text": "price above 200-day average ($268.17), just crossed back above"
     },
     {
-     "ok": true,
-     "text": "RSI 50, rising"
+     "ok": false,
+     "text": "RSI 44, falling"
     },
     {
      "ok": true,
@@ -5625,13 +5645,13 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 14.7 pts over 3 months"
+     "text": "beating S&P 500 by 8.6 pts over 3 months"
     }
    ],
    "weekly": {
     "confirms": false,
-    "down": false,
-    "text": "above 30-week average, 30-week average falling, weekly MACD negative"
+    "down": true,
+    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
    },
    "options": "",
    "value": {
@@ -5646,7 +5666,7 @@
     "cash_conversion": 0.3341508277130595,
     "eps_cagr": -0.12201207265374614,
     "rev_cagr2": 0.004641321083683536,
-    "pe": 52.23119266055046,
+    "pe": 49.48990825688074,
     "interest_cover": null,
     "current_ratio": 4.352643241532131,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -5676,7 +5696,7 @@
     "beneish": -2.6611880395331524,
     "piotroski": 6,
     "piotroski_of": 9,
-    "altman": 12.08349833600844,
+    "altman": 11.636571075195857,
     "altman_zone": "safe",
     "accruals": -0.06140325848146774
    },
@@ -5720,16 +5740,16 @@
    "why": [
     "fails fundamentals: no price or no valuation"
    ],
-   "price": 439.745,
+   "price": 430.47,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($354.55)"
+     "text": "price above 200-day average ($355.15)"
     },
     {
      "ok": false,
-     "text": "RSI 66, weak"
+     "text": "RSI 57, falling"
     },
     {
      "ok": true,
@@ -5834,16 +5854,16 @@
    "why": [
     "passes the screen, but the exit rules would sell it at once: debt up more than 20% in two years: don't buy"
    ],
-   "price": 155.42,
+   "price": 151.63,
    "score": "2",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($172.20)"
+     "text": "price below 200-day average ($172.14)"
     },
     {
      "ok": true,
-     "text": "RSI 53, recovering from 35"
+     "text": "RSI 48, recovering from 35"
     },
     {
      "ok": true,
@@ -5851,11 +5871,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
+     "text": "up-day volume 1.1x down-day volume"
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 6.5 pts over 3 months"
+     "text": "lagging S&P 500 by 5.1 pts over 3 months"
     }
    ],
    "weekly": {
@@ -5863,7 +5883,7 @@
     "down": true,
     "text": "below 30-week average, 30-week average falling, weekly MACD negative"
    },
-   "options": "Implied vol 38% vs recent actual 41%: options look cheap; buying long-dated calls fits.",
+   "options": "Implied vol 60% vs recent actual 41%: options look expensive; selling puts or spreads fits.",
    "value": {
     "bear": 174.46964706150834,
     "base": 242.70377354713037,
@@ -5876,7 +5896,7 @@
     "cash_conversion": null,
     "eps_cagr": 0.1875633220811006,
     "rev_cagr2": 0.12243675277636479,
-    "pe": 21.590022347043544,
+    "pe": 21.06353808057015,
     "interest_cover": 5.457637600494744,
     "current_ratio": 1.3333333333333333,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -5900,7 +5920,7 @@
     "beneish": null,
     "piotroski": 4,
     "piotroski_of": 5,
-    "altman": 6.098054505765227,
+    "altman": 6.049059471668448,
     "altman_zone": "safe",
     "accruals": null
    },
@@ -5944,16 +5964,16 @@
    "why": [
     "passes the screen, but the exit rules would sell it at once: debt up more than 20% in two years: don't buy"
    ],
-   "price": 284.38,
+   "price": 279.24,
    "score": "2",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($337.64)"
+     "text": "price below 200-day average ($337.16)"
     },
     {
      "ok": true,
-     "text": "RSI 42, recovering from 27"
+     "text": "RSI 40, recovering from 27"
     },
     {
      "ok": true,
@@ -5965,7 +5985,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 4.5 pts over 3 months"
+     "text": "lagging S&P 500 by 5.1 pts over 3 months"
     }
    ],
    "weekly": {
@@ -5973,7 +5993,7 @@
     "down": false,
     "text": "below 30-week average, 30-week average falling, weekly MACD positive"
    },
-   "options": "Implied vol 50% vs recent actual 51%: options look cheap; buying long-dated calls fits.",
+   "options": "Implied vol 53% vs recent actual 52%: options look cheap; buying long-dated calls fits.",
    "value": {
     "bear": 377.8756708853577,
     "base": 528.0874625630335,
@@ -5986,7 +6006,7 @@
     "cash_conversion": 1.708984032286366,
     "eps_cagr": 0.2562404152169857,
     "rev_cagr2": 0.1476237279972592,
-    "pe": 17.27703523693803,
+    "pe": 16.96476306196841,
     "interest_cover": 22.984375,
     "current_ratio": 1.5065433435009348,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -6012,7 +6032,7 @@
     "beneish": -2.9062440135405345,
     "piotroski": 7,
     "piotroski_of": 8,
-    "altman": 4.659849077697844,
+    "altman": 4.6118403106977315,
     "altman_zone": "safe",
     "accruals": -0.11586027337817315
    },
@@ -6056,16 +6076,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value; cash conversion only 57% of profit"
    ],
-   "price": 96.08,
+   "price": 95.16,
    "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($83.91)"
+     "text": "price above 200-day average ($83.99)"
     },
     {
      "ok": true,
-     "text": "RSI 53, rising"
+     "text": "RSI 49, rising"
     },
     {
      "ok": false,
@@ -6077,7 +6097,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 14.8 pts over 3 months"
+     "text": "beating S&P 500 by 16.8 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6098,7 +6118,7 @@
     "cash_conversion": 0.5742482294206432,
     "eps_cagr": 0.10940039245045807,
     "rev_cagr2": 0.023620583777153925,
-    "pe": 31.605263157894736,
+    "pe": 31.302631578947366,
     "interest_cover": 8.32043530834341,
     "current_ratio": 1.4587660354306657,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -6171,16 +6191,16 @@
    "why": [
     "passes the screen, but the exit rules would sell it at once: debt up more than 20% in two years: don't buy"
    ],
-   "price": 676.805,
-   "score": "4",
+   "price": 663.44,
+   "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($551.57)"
+     "text": "price above 200-day average ($552.35)"
     },
     {
-     "ok": true,
-     "text": "RSI 64, rising"
+     "ok": false,
+     "text": "RSI 55, falling"
     },
     {
      "ok": true,
@@ -6188,11 +6208,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 0.8x down-day volume"
+     "text": "up-day volume 0.9x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 24.1 pts over 3 months"
+     "text": "beating S&P 500 by 24.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6200,7 +6220,7 @@
     "down": false,
     "text": "above 30-week average, 30-week average rising, weekly MACD positive"
    },
-   "options": "Implied vol 26% vs recent actual 26%: options look cheap; buying long-dated calls fits.",
+   "options": "Implied vol 26% vs recent actual 27%: options look cheap; buying long-dated calls fits.",
    "value": {
     "bear": 1773.8046208545597,
     "base": 2484.694258602793,
@@ -6213,7 +6233,7 @@
     "cash_conversion": null,
     "eps_cagr": 0.18171473044132425,
     "rev_cagr2": 0.14303037916105898,
-    "pe": 5.85268938083708,
+    "pe": 5.737115185057074,
     "interest_cover": 26.173130193905816,
     "current_ratio": 1.0349705649767156,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -6235,7 +6255,7 @@
     "beneish": null,
     "piotroski": 5,
     "piotroski_of": 5,
-    "altman": 5.105269888466838,
+    "altman": 5.082906920328126,
     "altman_zone": "safe",
     "accruals": null
    },
@@ -6278,32 +6298,39 @@
    "stars": 0,
    "smart": {
     "cluster": false,
-    "buyers": 0,
-    "total": 0,
-    "buyers_detail": [],
+    "buyers": 1,
+    "total": 5027851.4799999995,
+    "buyers_detail": [
+     {
+      "owner": "Sanders Richard A",
+      "role": "Director",
+      "value": 5027851.4799999995,
+      "last": "2026-12-08"
+     }
+    ],
     "activist": null,
     "confirms": false,
-    "text": "no insider buying in 90 days"
+    "text": "1 insider bought $5,027,851 in 90 days: Sanders Richard A (Director) $5,027,851"
    },
    "holding": false,
    "source": "scan",
    "why": [
     "passes the screen, but the exit rules would sell it at once: debt up more than 20% in two years: don't buy"
    ],
-   "price": 1462.34,
-   "score": "3",
+   "price": 1420.26,
+   "score": "2",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($1,736.77)"
+     "text": "price below 200-day average ($1,735.04)"
     },
     {
      "ok": true,
-     "text": "RSI 41, recovering from 26"
+     "text": "RSI 37, recovering from 26"
     },
     {
-     "ok": true,
-     "text": "MACD crossed up"
+     "ok": false,
+     "text": "MACD momentum fading"
     },
     {
      "ok": true,
@@ -6311,7 +6338,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 19.1 pts over 3 months"
+     "text": "lagging S&P 500 by 17.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6319,7 +6346,7 @@
     "down": true,
     "text": "below 30-week average, 30-week average falling, weekly MACD negative"
    },
-   "options": "Implied vol 42% vs recent actual 52%: options look cheap; buying long-dated calls fits.",
+   "options": "Implied vol 47% vs recent actual 52%: options look cheap; buying long-dated calls fits.",
    "value": {
     "bear": 2339.2911682488575,
     "base": 3285.7038665498762,
@@ -6332,7 +6359,7 @@
     "cash_conversion": 4.5887640449438205,
     "eps_cagr": 0.42290758009805884,
     "rev_cagr2": 0.38295231036303834,
-    "pe": 37.11522842639594,
+    "pe": 36.04720812182741,
     "interest_cover": 5.238952536824877,
     "current_ratio": 1.172528201725282,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -6346,7 +6373,7 @@
     }
    },
    "flags": [
-    "Altman Z-Score 2.49 is in the grey zone (1.81 to 2.99).",
+    "Altman Z-Score 2.46 is in the grey zone (1.81 to 2.99).",
     "Gross margin fell from 50.2% to 44.5% in two years.",
     "Operating margin fell from 14.6% to 11.1% in two years."
    ],
@@ -6360,7 +6387,7 @@
     "beneish": -3.0942169655542116,
     "piotroski": 5,
     "piotroski_of": 9,
-    "altman": 2.4926909230877827,
+    "altman": 2.4570550218834066,
     "altman_zone": "grey",
     "accruals": -0.29821846956367976
    },
@@ -6404,16 +6431,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 78.55,
-   "score": "4",
+   "price": 77.32,
+   "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($69.34)"
+     "text": "price above 200-day average ($69.39)"
     },
     {
-     "ok": true,
-     "text": "RSI 59, rising"
+     "ok": false,
+     "text": "RSI 53, falling"
     },
     {
      "ok": true,
@@ -6425,7 +6452,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 20.1 pts over 3 months"
+     "text": "beating S&P 500 by 21.6 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6446,7 +6473,7 @@
     "cash_conversion": 1.0165141794161194,
     "eps_cagr": -0.05050975325430129,
     "rev_cagr2": -0.024898456541713854,
-    "pe": 19.065533980582522,
+    "pe": 18.766990291262132,
     "interest_cover": 8.41036533559898,
     "current_ratio": 0.6480227223071882,
     "growth_quality": "EPS and revenue growing together",
@@ -6474,7 +6501,7 @@
     "beneish": -2.373407298934697,
     "piotroski": 6,
     "piotroski_of": 9,
-    "altman": 4.966563698984402,
+    "altman": 4.934276558689619,
     "altman_zone": "safe",
     "accruals": -0.06675784255064536
    },
@@ -6518,16 +6545,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value"
    ],
-   "price": 176.53,
+   "price": 173.72,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($149.50)"
+     "text": "price above 200-day average ($149.57)"
     },
     {
      "ok": false,
-     "text": "RSI 69, weak"
+     "text": "RSI 59, falling"
     },
     {
      "ok": false,
@@ -6539,7 +6566,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 28.4 pts over 3 months"
+     "text": "beating S&P 500 by 28.1 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6560,7 +6587,7 @@
     "cash_conversion": 0.9747542591526471,
     "eps_cagr": 0.04865045371962662,
     "rev_cagr2": 0.01765142220500171,
-    "pe": 26.66616314199396,
+    "pe": 26.241691842900302,
     "interest_cover": 22.517673888255416,
     "current_ratio": 0.6773143122964801,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -6587,7 +6614,7 @@
     "beneish": -2.6428030461323484,
     "piotroski": 6,
     "piotroski_of": 9,
-    "altman": 6.141127229836605,
+    "altman": 6.084565327053056,
     "altman_zone": "safe",
     "accruals": -0.02788458482951476
    },
@@ -6631,20 +6658,20 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; not cheap enough vs base-case value; return on capital only 9%"
    ],
-   "price": 22.315,
+   "price": 22.46,
    "score": "0",
    "checks": [
     {
      "ok": false,
-     "text": "price below 200-day average ($24.05)"
+     "text": "price below 200-day average ($24.03)"
     },
     {
      "ok": false,
-     "text": "RSI 45, falling"
+     "text": "RSI 48, falling"
     },
     {
      "ok": false,
-     "text": "MACD momentum fading"
+     "text": "MACD below signal"
     },
     {
      "ok": false,
@@ -6652,7 +6679,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 7.6 pts over 3 months"
+     "text": "lagging S&P 500 by 5.1 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6673,7 +6700,7 @@
     "cash_conversion": 1.234878755206021,
     "eps_cagr": 0.24223476369075558,
     "rev_cagr2": 0.013065236267781666,
-    "pe": 7.340460526315789,
+    "pe": 7.3881578947368425,
     "interest_cover": 3.551146384479718,
     "current_ratio": 0.9061361100780959,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -6745,16 +6772,16 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; neither FCF improving nor debt falling; not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 171.81,
+   "price": 165.065,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($139.84)"
+     "text": "price above 200-day average ($140.10)"
     },
     {
      "ok": false,
-     "text": "RSI 56, falling"
+     "text": "RSI 47, falling"
     },
     {
      "ok": false,
@@ -6766,7 +6793,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 15.3 pts over 3 months"
+     "text": "beating S&P 500 by 14.4 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6787,7 +6814,7 @@
     "cash_conversion": 0.9322942852354618,
     "eps_cagr": -0.04637744722853654,
     "rev_cagr2": -0.012327878209767107,
-    "pe": 21.13284132841328,
+    "pe": 20.30319803198032,
     "interest_cover": 11.498876404494382,
     "current_ratio": 0.9422986340084786,
     "growth_quality": "EPS and revenue growing together",
@@ -6858,8 +6885,8 @@
    "why": [
     "fails fundamentals: revenue growth below threshold; free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; return on capital only 9%"
    ],
-   "price": 48.39,
-   "score": "3",
+   "price": 48.015,
+   "score": "2",
    "checks": [
     {
      "ok": true,
@@ -6867,11 +6894,11 @@
     },
     {
      "ok": false,
-     "text": "RSI 61, falling"
+     "text": "RSI 58, falling"
     },
     {
-     "ok": true,
-     "text": "MACD above signal and rising"
+     "ok": false,
+     "text": "MACD momentum fading"
     },
     {
      "ok": false,
@@ -6879,7 +6906,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 2.5 pts over 3 months"
+     "text": "beating S&P 500 by 4.1 pts over 3 months"
     }
    ],
    "weekly": {
@@ -6900,7 +6927,7 @@
     "cash_conversion": null,
     "eps_cagr": 0.2150570506620817,
     "rev_cagr2": 0.01561619551240856,
-    "pe": 11.918719211822662,
+    "pe": 11.826354679802957,
     "interest_cover": 4.370929190319689,
     "current_ratio": 0.9126503126503126,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -6970,16 +6997,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value"
    ],
-   "price": 352.37,
-   "score": "4",
+   "price": 341.34,
+   "score": "3",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($307.87)"
+     "text": "price above 200-day average ($308.21)"
     },
     {
-     "ok": true,
-     "text": "RSI 54, rising"
+     "ok": false,
+     "text": "RSI 43, falling"
     },
     {
      "ok": true,
@@ -6991,7 +7018,7 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 12.1 pts over 3 months"
+     "text": "beating S&P 500 by 10.5 pts over 3 months"
     }
    ],
    "weekly": {
@@ -7012,7 +7039,7 @@
     "cash_conversion": 1.0168944812544944,
     "eps_cagr": 0.21530806144389847,
     "rev_cagr2": 0.1065847340125754,
-    "pe": 39.23942093541203,
+    "pe": 38.01113585746102,
     "interest_cover": null,
     "current_ratio": 1.0231998352117235,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -7036,7 +7063,7 @@
     "beneish": -2.507069357737914,
     "piotroski": 9,
     "piotroski_of": 9,
-    "altman": 13.173716204156294,
+    "altman": 12.840608597488602,
     "altman_zone": "safe",
     "accruals": -0.033836570047486934
    },
@@ -7080,12 +7107,12 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 134.68,
+   "price": 134.885,
    "score": "4",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($123.27)"
+     "text": "price above 200-day average ($123.19)"
     },
     {
      "ok": true,
@@ -7097,11 +7124,11 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.1x down-day volume"
+     "text": "up-day volume 1.2x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 14.2 pts over 3 months"
+     "text": "beating S&P 500 by 16.5 pts over 3 months"
     }
    ],
    "weekly": {
@@ -7122,7 +7149,7 @@
     "cash_conversion": 1.109855733107412,
     "eps_cagr": -0.04748502992765491,
     "rev_cagr2": 0.05082266996327656,
-    "pe": 19.661313868613142,
+    "pe": 19.69124087591241,
     "interest_cover": 7.587865849459404,
     "current_ratio": 1.1345567928218603,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -7137,7 +7164,7 @@
    },
    "flags": [
     "Bear case is below today's price - the thesis depends on growth continuing.",
-    "Altman Z-Score 2.64 is in the grey zone (1.81 to 2.99)."
+    "Altman Z-Score 2.65 is in the grey zone (1.81 to 2.99)."
    ],
    "bear_score": 0,
    "bear_signs": [],
@@ -7147,7 +7174,7 @@
     "beneish": -2.7404411862083484,
     "piotroski": 8,
     "piotroski_of": 9,
-    "altman": 2.6446020893324818,
+    "altman": 2.6458117990533374,
     "altman_zone": "grey",
     "accruals": -0.06835136487564517
    },
@@ -7191,16 +7218,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value; earnings per share not growing"
    ],
-   "price": 266.77,
+   "price": 257.26,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price above 200-day average ($250.11)"
+     "text": "price above 200-day average ($250.19)"
     },
     {
      "ok": false,
-     "text": "RSI 46, falling"
+     "text": "RSI 37, falling"
     },
     {
      "ok": false,
@@ -7212,13 +7239,13 @@
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 4.8 pts over 3 months"
+     "text": "beating S&P 500 by 5.0 pts over 3 months"
     }
    ],
    "weekly": {
     "confirms": false,
     "down": false,
-    "text": "above 30-week average, 30-week average rising, weekly MACD negative"
+    "text": "below 30-week average, 30-week average rising, weekly MACD negative"
    },
    "options": "",
    "value": {
@@ -7233,7 +7260,7 @@
     "cash_conversion": 0.7601383791747235,
     "eps_cagr": -0.10337529586882954,
     "rev_cagr2": 0.05170524084479311,
-    "pe": 24.185856754306435,
+    "pe": 23.32366273798731,
     "interest_cover": null,
     "current_ratio": 1.027676163027011,
     "growth_quality": "revenue growing faster than EPS: costs rising",
@@ -7301,16 +7328,16 @@
    "why": [
     "fails fundamentals: not cheap enough vs base-case value"
    ],
-   "price": 457.83,
-   "score": "2",
+   "price": 441.51,
+   "score": "1",
    "checks": [
     {
-     "ok": true,
-     "text": "price above 200-day average ($446.70)"
+     "ok": false,
+     "text": "price below 200-day average ($446.92)"
     },
     {
      "ok": true,
-     "text": "RSI 36, recovering from 27"
+     "text": "RSI 32, recovering from 27"
     },
     {
      "ok": false,
@@ -7322,7 +7349,7 @@
     },
     {
      "ok": false,
-     "text": "lagging S&P 500 by 2.7 pts over 3 months"
+     "text": "lagging S&P 500 by 3.0 pts over 3 months"
     }
    ],
    "weekly": {
@@ -7343,7 +7370,7 @@
     "cash_conversion": 0.6569596283173266,
     "eps_cagr": 0.23336387196883868,
     "rev_cagr2": 0.16351655569183898,
-    "pe": 25.5058495821727,
+    "pe": 24.5966573816156,
     "interest_cover": 50.880694854146185,
     "current_ratio": 1.2303272619576484,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
@@ -7368,7 +7395,7 @@
     "beneish": -2.653522939963203,
     "piotroski": 6,
     "piotroski_of": 9,
-    "altman": 8.259686112744824,
+    "altman": 8.028729414885087,
     "altman_zone": "safe",
     "accruals": -0.0714197036545497
    },

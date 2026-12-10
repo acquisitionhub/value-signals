@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 21:56 UTC",
+ "updated": "2026-12-10 23:42 UTC",
  "symbol": "SPY",
  "feed": "sip",
  "rules": {
@@ -186,19 +186,19 @@
   ]
  },
  "trial": {
-  "trades": 16,
-  "win_rate": 0.25,
-  "avg_r": -0.628,
-  "total_r": -10.04,
-  "return": -0.0491,
-  "end_equity": 4754.41,
-  "max_drawdown": 0.0532,
+  "trades": 19,
+  "win_rate": 0.211,
+  "avg_r": -0.673,
+  "total_r": -12.79,
+  "return": -0.0621,
+  "end_equity": 4689.36,
+  "max_drawdown": 0.0662,
   "by_setup": {
    "A": {
-    "trades": 3,
+    "trades": 4,
     "win_rate": 0.0,
-    "avg_r": -1.073,
-    "total_r": -3.22
+    "avg_r": -1.068,
+    "total_r": -4.27
    },
    "B": {
     "trades": 7,
@@ -207,10 +207,10 @@
     "total_r": -6.04
    },
    "C1": {
-    "trades": 5,
-    "win_rate": 0.6,
-    "avg_r": 0.056,
-    "total_r": 0.28
+    "trades": 6,
+    "win_rate": 0.5,
+    "avg_r": -0.042,
+    "total_r": -0.25
    },
    "C2": {
     "trades": 1,
@@ -219,10 +219,10 @@
     "total_r": -1.06
    },
    "D1": {
-    "trades": 0,
-    "win_rate": null,
-    "avg_r": null,
-    "total_r": 0
+    "trades": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.17,
+    "total_r": -1.17
    },
    "D2": {
     "trades": 0,
@@ -231,18 +231,18 @@
     "total_r": 0
    }
   },
-  "days": 10
+  "days": 11
  },
  "scorecard": {
   "tests": [
    {
     "test": "Number of trades (40 or more)",
-    "value": 16,
+    "value": 19,
     "pass": false
    },
    {
     "test": "Average result per trade after costs (+0.2R or better)",
-    "value": -0.628,
+    "value": -0.673,
     "pass": false
    },
    {
@@ -252,8 +252,8 @@
    },
    {
     "test": "Largest drop from a high point (6% or less)",
-    "value": 0.0532,
-    "pass": true
+    "value": 0.0662,
+    "pass": false
    },
    {
     "test": "Profitable weeks (at least 3 of the last 4)",
@@ -261,7 +261,7 @@
     "pass": null
    }
   ],
-  "passed": 2,
+  "passed": 1,
   "weeks": [
    {
     "week": "2026-W48",
@@ -273,9 +273,9 @@
    },
    {
     "week": "2026-W50",
-    "pnl": -57.15
+    "pnl": -122.2
    }
   ],
-  "verdict": "Trial running: day 16 of 30 (decision on 2026-12-24)."
+  "verdict": "Trial running: day 17 of 30 (decision on 2026-12-24)."
  }
 }
