@@ -88,15 +88,6 @@
   "trig": [],
   "date": "2026-12-12"
  },
- "CRWV": {
-  "signal": "GREY",
-  "strong": false,
-  "stars": 0,
-  "smart": false,
-  "idea": false,
-  "trig": [],
-  "date": "2026-12-12"
- },
  "GM": {
   "signal": "GREY",
   "strong": false,
@@ -292,6 +283,15 @@
   "trig": [],
   "date": "2026-12-12"
  },
+ "CVNA": {
+  "signal": "GREY",
+  "strong": false,
+  "stars": 0,
+  "smart": false,
+  "idea": false,
+  "trig": [],
+  "date": "2026-12-12"
+ },
  "DUK": {
   "signal": "GREY",
   "strong": false,
@@ -332,7 +332,7 @@
   "trig": [],
   "date": "2026-12-12"
  },
- "JCI": {
+ "HLT": {
   "signal": "GREY",
   "strong": false,
   "stars": 0,

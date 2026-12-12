@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12 22:52 UTC",
- "mode": "daily",
+ "updated": "2026-12-12 23:37 UTC",
+ "mode": "weekly",
  "paper": true,
  "stocks": [
   {
@@ -1313,145 +1313,6 @@
     "action": "Small put spread only, or wait for a warning filing to upgrade it.",
     "strength": 11.5,
     "reason": "retained earnings negative or shrinking; stretched finances (interest cover or current ratio)"
-   }
-  },
-  {
-   "ticker": "CRWV",
-   "name": "CoreWeave, Inc.",
-   "signal": "GREY",
-   "strong": false,
-   "stars": 0,
-   "smart": {
-    "cluster": false,
-    "buyers": 0,
-    "total": 0,
-    "buyers_detail": [],
-    "activist": null,
-    "confirms": false,
-    "text": "no insider buying in 90 days"
-   },
-   "holding": false,
-   "source": "scan",
-   "why": [
-    "fails fundamentals: free cash flow not consistently positive; neither FCF improving nor debt falling; no price or no valuation; share count rising (dilution); return on capital only -0%; possible earnings manipulation (Beneish M-Score 0.12); Altman Z-Score 0.04: financial distress zone"
-   ],
-   "price": 40.735,
-   "score": "1",
-   "checks": [
-    {
-     "ok": false,
-     "text": "price below 200-day average ($84.63)"
-    },
-    {
-     "ok": true,
-     "text": "RSI 39, recovering from 33"
-    },
-    {
-     "ok": false,
-     "text": "MACD momentum fading"
-    },
-    {
-     "ok": false,
-     "text": "up-day volume 0.8x down-day volume"
-    },
-    {
-     "ok": false,
-     "text": "lagging S&P 500 by 43.9 pts over 3 months"
-    }
-   ],
-   "weekly": {
-    "confirms": false,
-    "down": true,
-    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
-   },
-   "options": "",
-   "value": {
-    "bear": null,
-    "base": null,
-    "bull": null
-   },
-   "quality": {
-    "score": 0,
-    "score_of": 3,
-    "roic": -0.0016838886057179926,
-    "cash_conversion": null,
-    "eps_cagr": null,
-    "rev_cagr2": 3.7335096426560606,
-    "pe": null,
-    "interest_cover": -0.04006968641114982,
-    "current_ratio": 0.4554744525547445,
-    "growth_quality": null,
-    "checks": {
-     "Return on capital >= 10%": false,
-     "Cash conversion >= 70%": null,
-     "EPS growing with revenue": null,
-     "Interest cover >= 3x": false,
-     "Current ratio >= 1": false,
-     "Retained earnings growing": null
-    }
-   },
-   "flags": [
-    "Loss-making on a net income basis in the latest year.",
-    "Interest cover only -0.0x: debt costs are heavy.",
-    "Current ratio 0.46: short-term debts exceed short-term assets.",
-    "Negative retained earnings: past losses, or buybacks/dividends larger than profits."
-   ],
-   "bear_score": 5,
-   "bear_signs": [
-    "retained earnings negative or shrinking",
-    "stretched finances (interest cover or current ratio)",
-    "possible earnings manipulation (Beneish 0.12)",
-    "bankruptcy-risk zone (Altman Z 0.04)",
-    "price breaking down"
-   ],
-   "bear_stars": 2,
-   "bear_wait": false,
-   "forensic": {
-    "beneish": 0.12273016816068033,
-    "piotroski": 4,
-    "piotroski_of": 8,
-    "altman": 0.03987689444799507,
-    "altman_zone": "distress",
-    "accruals": -0.12586579280554108
-   },
-   "option_idea": {
-    "strategy": "Bear put spread",
-    "bias": "bearish",
-    "expiry": "2027-04-16",
-    "legs": [
-     "Buy 2027-04-16 $40 put @ $9.48",
-     "Sell 2027-04-16 $30 put @ $3.84"
-    ],
-    "max_loss": 5.640000000000001,
-    "max_gain": 4.359999999999999,
-    "gain_at_target": 3.80875,
-    "breakeven": 34.36,
-    "target": 30.55125,
-    "iv": 1.0523,
-    "reward_risk": 0.6753102836879432,
-    "why": "bearish setup (5 warning signs): defined-risk put spread, never a short sale",
-    "meets_rule": false,
-    "contracts": 2,
-    "risk_budget": 1491.2845499999999,
-    "max_loss_total": 1128.0
-   },
-   "trig": {
-    "fired": false,
-    "strong": false,
-    "score": 0,
-    "fresh": false,
-    "events": [],
-    "keys": [],
-    "text": "no warning filings in 365 days"
-   },
-   "catalyst": false,
-   "rank": {
-    "tier": 6,
-    "name": "WATCH",
-    "icon": "\ud83d\udc40",
-    "action": "No trade yet. Check again when it changes tier.",
-    "strength": 10.7,
-    "reason": "bad accounts, chart still rising: wait"
    }
   },
   {
@@ -3967,6 +3828,121 @@
    }
   },
   {
+   "ticker": "CVNA",
+   "name": "CARVANA CO.",
+   "signal": "GREY",
+   "strong": false,
+   "stars": 0,
+   "smart": {
+    "cluster": false,
+    "buyers": 0,
+    "total": 0,
+    "buyers_detail": [],
+    "activist": null,
+    "confirms": false,
+    "text": "no insider buying in 90 days"
+   },
+   "holding": false,
+   "source": "scan",
+   "why": [
+    "fails fundamentals: not cheap enough vs base-case value; share count rising (dilution); possible earnings manipulation (Beneish M-Score -1.39)"
+   ],
+   "price": 77.98,
+   "score": "5",
+   "checks": [
+    {
+     "ok": true,
+     "text": "price above 200-day average ($68.12), just crossed back above"
+    },
+    {
+     "ok": true,
+     "text": "RSI 62, rising"
+    },
+    {
+     "ok": true,
+     "text": "MACD crossed up"
+    },
+    {
+     "ok": true,
+     "text": "up-day volume 1.4x down-day volume"
+    },
+    {
+     "ok": true,
+     "text": "beating S&P 500 by 17.1 pts over 3 months"
+    }
+   ],
+   "weekly": {
+    "confirms": false,
+    "down": false,
+    "text": "above 30-week average, 30-week average falling, weekly MACD positive"
+   },
+   "options": "",
+   "value": {
+    "bear": 47.818361447713464,
+    "base": 70.9814234743888,
+    "bull": 85.50288275852412
+   },
+   "quality": {
+    "score": 6,
+    "score_of": 6,
+    "roic": 0.24142810722989438,
+    "cash_conversion": 1.1765844218674408,
+    "eps_cagr": 2.3565855667130946,
+    "rev_cagr2": 0.37358395953131285,
+    "pe": 9.228402366863907,
+    "interest_cover": 3.724752475247525,
+    "current_ratio": 4.311389071757735,
+    "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
+    "checks": {
+     "Return on capital >= 10%": true,
+     "Cash conversion >= 70%": true,
+     "EPS growing with revenue": true,
+     "Interest cover >= 3x": true,
+     "Current ratio >= 1": true,
+     "Retained earnings growing": true
+    }
+   },
+   "flags": [
+    "Debt is 6.2x average free cash flow.",
+    "Bear case is below today's price - the thesis depends on growth continuing.",
+    "Negative retained earnings: past losses, or buybacks/dividends larger than profits."
+   ],
+   "bear_score": 2,
+   "bear_signs": [
+    "retained earnings negative or shrinking",
+    "possible earnings manipulation (Beneish -1.39)"
+   ],
+   "bear_stars": 0,
+   "bear_wait": false,
+   "forensic": {
+    "beneish": -1.3877717980388948,
+    "piotroski": 5,
+    "piotroski_of": 9,
+    "altman": 3.632127343396513,
+    "altman_zone": "safe",
+    "accruals": 0.034217200830066866
+   },
+   "option_idea": null,
+   "trig": {
+    "fired": false,
+    "strong": false,
+    "score": 0,
+    "fresh": false,
+    "events": [],
+    "keys": [],
+    "text": "no warning filings in 365 days"
+   },
+   "catalyst": false,
+   "rank": {
+    "tier": 8,
+    "name": "IGNORE",
+    "icon": "\u26aa",
+    "action": "",
+    "strength": 4,
+    "reason": ""
+   }
+  },
+  {
    "ticker": "DUK",
    "name": "Duke Energy CORP",
    "signal": "GREY",
@@ -4444,8 +4420,8 @@
    }
   },
   {
-   "ticker": "JCI",
-   "name": "Johnson Controls International plc",
+   "ticker": "HLT",
+   "name": "Hilton Worldwide Holdings Inc.",
    "signal": "GREY",
    "strong": false,
    "stars": 0,
@@ -4461,18 +4437,18 @@
    "holding": false,
    "source": "scan",
    "why": [
-    "fails fundamentals: free cash flow not consistently positive; no price or no valuation"
+    "fails fundamentals: not cheap enough vs base-case value"
    ],
-   "price": 134.2,
+   "price": 365.08,
    "score": "2",
    "checks": [
     {
      "ok": true,
-     "text": "price below 200-day average ($142.17)"
+     "text": "price above 200-day average ($329.59)"
     },
     {
      "ok": false,
-     "text": "RSI 42, falling"
+     "text": "RSI 49, falling"
     },
     {
      "ok": false,
@@ -4480,62 +4456,64 @@
     },
     {
      "ok": false,
-     "text": "up-day volume 1.0x down-day volume"
+     "text": "up-day volume 0.9x down-day volume"
     },
     {
      "ok": true,
-     "text": "beating S&P 500 by 4.7 pts over 3 months"
+     "text": "beating S&P 500 by 24.7 pts over 3 months"
     }
    ],
    "weekly": {
-    "confirms": false,
-    "down": true,
-    "text": "below 30-week average, 30-week average falling, weekly MACD negative"
+    "confirms": true,
+    "down": false,
+    "text": "above 30-week average, 30-week average rising, weekly MACD positive"
    },
    "options": "",
    "value": {
-    "bear": null,
-    "base": null,
-    "bull": null
+    "bear": 85.17920488263404,
+    "base": 136.6963838078525,
+    "bull": 168.9936947304987
    },
    "quality": {
-    "score": 1,
-    "score_of": 3,
-    "roic": null,
-    "cash_conversion": null,
-    "eps_cagr": 0.36277028773849374,
-    "rev_cagr2": 0.05747187947486232,
-    "pe": 28.675213675213673,
-    "interest_cover": null,
-    "current_ratio": 0.9039399334313801,
+    "score": 5,
+    "score_of": 6,
+    "roic": 0.31350122676274234,
+    "cash_conversion": 1.3888216791676748,
+    "eps_cagr": 0.18886286810909825,
+    "rev_cagr2": 0.08455425795416383,
+    "pe": 59.65359477124183,
+    "interest_cover": 4.343548387096774,
+    "current_ratio": 0.6645962732919255,
     "growth_quality": "EPS growing faster than revenue: margins or buybacks improving",
     "checks": {
-     "Return on capital >= 10%": null,
-     "Cash conversion >= 70%": null,
+     "Return on capital >= 10%": true,
+     "Cash conversion >= 70%": true,
      "EPS growing with revenue": true,
-     "Interest cover >= 3x": null,
+     "Interest cover >= 3x": true,
      "Current ratio >= 1": false,
-     "Retained earnings growing": false
+     "Retained earnings growing": true
     }
    },
    "flags": [
-    "Current ratio 0.90: short-term debts exceed short-term assets.",
-    "Goodwill is 41% of assets: growth bought through acquisitions; write-down risk."
+    "Debt is 6.5x average free cash flow.",
+    "Bear case is below today's price - the thesis depends on growth continuing.",
+    "Current ratio 0.66: short-term debts exceed short-term assets.",
+    "Negative retained earnings: past losses, or buybacks/dividends larger than profits."
    ],
    "bear_score": 2,
    "bear_signs": [
-    "retained earnings negative or shrinking",
+    "paying out more than it generates (retained earnings shrinking too)",
     "stretched finances (interest cover or current ratio)"
    ],
    "bear_stars": 0,
    "bear_wait": false,
    "forensic": {
-    "beneish": null,
+    "beneish": -2.568310336923699,
     "piotroski": 5,
-    "piotroski_of": 7,
-    "altman": null,
-    "altman_zone": null,
-    "accruals": null
+    "piotroski_of": 8,
+    "altman": 3.3703366868254516,
+    "altman_zone": "safe",
+    "accruals": -0.040365209034118214
    },
    "option_idea": null,
    "trig": {
