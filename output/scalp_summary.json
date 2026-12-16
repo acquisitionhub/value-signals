@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 02:45 UTC",
+ "updated": "2026-12-16 17:42 UTC",
  "symbol": "SPY",
  "feed": "sip",
  "rules": {
@@ -186,12 +186,12 @@
   ]
  },
  "trial": {
-  "trades": 25,
-  "win_rate": 0.2,
-  "avg_r": -0.683,
-  "total_r": -17.07,
-  "return": -0.0821,
-  "end_equity": 4589.59,
+  "trades": 28,
+  "win_rate": 0.25,
+  "avg_r": -0.553,
+  "total_r": -15.49,
+  "return": -0.0748,
+  "end_equity": 4625.83,
   "max_drawdown": 0.086,
   "by_setup": {
    "A": {
@@ -201,22 +201,22 @@
     "total_r": -6.37
    },
    "B": {
-    "trades": 8,
-    "win_rate": 0.25,
-    "avg_r": -0.617,
-    "total_r": -4.94
+    "trades": 9,
+    "win_rate": 0.333,
+    "avg_r": -0.394,
+    "total_r": -3.55
    },
    "C1": {
-    "trades": 8,
-    "win_rate": 0.375,
-    "avg_r": -0.31,
-    "total_r": -2.48
+    "trades": 9,
+    "win_rate": 0.333,
+    "avg_r": -0.404,
+    "total_r": -3.64
    },
    "C2": {
-    "trades": 2,
-    "win_rate": 0.0,
-    "avg_r": -1.055,
-    "total_r": -2.11
+    "trades": 3,
+    "win_rate": 0.333,
+    "avg_r": -0.253,
+    "total_r": -0.76
    },
    "D1": {
     "trades": 1,
@@ -231,18 +231,18 @@
     "total_r": 0
    }
   },
-  "days": 14
+  "days": 15
  },
  "scorecard": {
   "tests": [
    {
     "test": "Number of trades (40 or more)",
-    "value": 25,
+    "value": 28,
     "pass": false
    },
    {
     "test": "Average result per trade after costs (+0.2R or better)",
-    "value": -0.683,
+    "value": -0.553,
     "pass": false
    },
    {
@@ -257,7 +257,7 @@
    },
    {
     "test": "Profitable weeks (at least 3 of the last 4)",
-    "value": "1 of 4",
+    "value": "2 of 4",
     "pass": false
    }
   ],
@@ -277,7 +277,7 @@
    },
    {
     "week": "2026-W51",
-    "pnl": -24.15
+    "pnl": 12.09
    }
   ],
   "verdict": "Trial running: day 23 of 30 (decision on 2026-12-24)."
