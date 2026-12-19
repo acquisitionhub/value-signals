@@ -12,17 +12,6 @@
   ],
   "date": "2026-12-19"
  },
- "KHC": {
-  "signal": "GREY",
-  "strong": false,
-  "stars": 0,
-  "smart": false,
-  "idea": true,
-  "trig": [
-   "0001637459-26-000057:delisting"
-  ],
-  "date": "2026-12-19"
- },
  "BA": {
   "signal": "GREY",
   "strong": false,
@@ -96,6 +85,24 @@
   "stars": 0,
   "smart": false,
   "idea": true,
+  "trig": [],
+  "date": "2026-12-19"
+ },
+ "ECHO": {
+  "signal": "GREY",
+  "strong": false,
+  "stars": 0,
+  "smart": false,
+  "idea": false,
+  "trig": [],
+  "date": "2026-12-19"
+ },
+ "CRWV": {
+  "signal": "GREY",
+  "strong": false,
+  "stars": 0,
+  "smart": false,
+  "idea": false,
   "trig": [],
   "date": "2026-12-19"
  },
@@ -301,17 +308,6 @@
   "trig": [],
   "date": "2026-12-19"
  },
- "EXPE": {
-  "signal": "AMBER",
-  "strong": false,
-  "stars": 0,
-  "smart": false,
-  "idea": false,
-  "trig": [
-   "0001324424-26-000016:cfo_exit"
-  ],
-  "date": "2026-12-19"
- },
  "GOOGL": {
   "signal": "GREY",
   "strong": false,
@@ -332,7 +328,7 @@
   "trig": [],
   "date": "2026-12-19"
  },
- "HLT": {
+ "JCI": {
   "signal": "GREY",
   "strong": false,
   "stars": 0,
@@ -360,15 +356,6 @@
   "date": "2026-12-19"
  },
  "MAR": {
-  "signal": "GREY",
-  "strong": false,
-  "stars": 0,
-  "smart": false,
-  "idea": false,
-  "trig": [],
-  "date": "2026-12-19"
- },
- "MDLZ": {
   "signal": "GREY",
   "strong": false,
   "stars": 0,
