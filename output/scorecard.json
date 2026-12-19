@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "started": "2026-11-15",
  "decision_date": "2027-02-13",
- "days": 33,
+ "days": 34,
  "start_equity": 100000.0,
- "equity": 99125.81,
- "return": -0.00874189999999997,
- "spx_return": -0.049769976268444927,
+ "equity": 99204.49,
+ "return": -0.007955099999999993,
+ "spx_return": -0.0357431688917762,
  "max_drawdown": 0.010018699999999936,
  "trades": 7,
  "open": 1,
  "closed": 6,
  "win_rate": 0.14285714285714285,
- "avg_win": 0.0024110469788849453,
+ "avg_win": 0.01883539124716882,
  "avg_loss": -0.04165436478020682,
  "best": {
   "ticker": "HEI",
@@ -20,9 +20,9 @@
   "closed": null,
   "qty": 14.0,
   "entry": 342.175,
-  "exit": 343.0,
-  "pnl": 11.54999999999984,
-  "pnl_pct": 0.0024110469788849453,
+  "exit": 348.62,
+  "pnl": 90.2299999999999,
+  "pnl_pct": 0.01883539124716882,
   "open": true,
   "reason": ""
  },
@@ -38,11 +38,11 @@
   "open": false,
   "reason": "debt up more than 20% in two years"
  },
- "return_ex_best": -0.008857400000000022,
+ "return_ex_best": -0.008857399999999946,
  "tests": [
   {
    "test": "Beats the S&P 500 by 2+ points",
-   "value": 0.04102807626844496,
+   "value": 0.027788068891776208,
    "pass": true
   },
   {
@@ -57,10 +57,10 @@
   },
   {
    "test": "Still beats the S&P 500 without the single best trade",
-   "value": 0.040912576268444904,
+   "value": 0.026885768891776254,
    "pass": true
   }
  ],
  "passed": 3,
- "verdict": "Trial running: day 33 of 90 (decision on 2027-02-13)."
+ "verdict": "Trial running: day 34 of 90 (decision on 2027-02-13)."
 }

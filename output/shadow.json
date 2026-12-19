@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 13:32 UTC",
+ "updated": "2026-12-19 12:53 UTC",
  "settings": {
   "odd_top_share": 0.05,
   "odd_seeds": 5,
@@ -13,19 +13,19 @@
  "mood": {
   "today": "Stressed",
   "since": "2026-11-05",
-  "confidence": 1.0,
+  "confidence": 0.98,
   "exposure": 0.2,
   "now": {
-   "trend_20d": -0.0154,
-   "trend_60d": -0.0636,
-   "vol_20d": 0.302,
-   "vs_200d": -0.0199,
-   "drawdown": -0.0771
+   "trend_20d": 0.0193,
+   "trend_60d": -0.049,
+   "vol_20d": 0.2977,
+   "vs_200d": -0.0058,
+   "drawdown": -0.0634
   },
   "stats": {
    "Calm": {
     "days": 234,
-    "share": 0.729,
+    "share": 0.727,
     "next20_avg": 0.0056,
     "next20_worst": -0.0719,
     "next20_down_share": 0.372
@@ -33,32 +33,28 @@
    "Choppy": {
     "days": 73,
     "share": 0.227,
-    "next20_avg": 0.0056,
+    "next20_avg": 0.0059,
     "next20_worst": -0.091,
-    "next20_down_share": 0.593
+    "next20_down_share": 0.583
    },
    "Stressed": {
-    "days": 14,
-    "share": 0.044,
+    "days": 15,
+    "share": 0.047,
     "next20_avg": 0.0455,
     "next20_worst": 0.0409,
     "next20_down_share": 0.0
    }
   },
   "baseline": {
-   "next20_avg": 0.0066,
-   "next20_down_share": 0.405,
+   "next20_avg": 0.0067,
+   "next20_down_share": 0.404,
    "next20_worst": -0.091
   },
-  "oos_days": 321,
+  "oos_days": 322,
   "oos_from": "2025-09-10",
-  "history_days": 573,
+  "history_days": 574,
   "history_from": "2024-09-06",
   "recent": [
-   {
-    "d": "2026-09-24",
-    "m": "Calm"
-   },
    {
     "d": "2026-09-25",
     "m": "Calm"
@@ -293,6 +289,10 @@
    },
    {
     "d": "2026-12-17",
+    "m": "Stressed"
+   },
+   {
+    "d": "2026-12-18",
     "m": "Stressed"
    }
   ]
@@ -1716,33 +1716,33 @@
  },
  "track_record": {
   "checked": 12,
-  "avg_vs_spy": 0.0955,
+  "avg_vs_spy": 0.096,
   "lagged_share": 0.333,
   "worst": [
    {
     "ticker": "XYZ",
     "since": "2026-11-18",
-    "vs_spy": -0.048
+    "vs_spy": -0.0589
    },
    {
     "ticker": "SBUX",
     "since": "2026-11-18",
-    "vs_spy": -0.0358
+    "vs_spy": -0.0305
    },
    {
     "ticker": "TTWO",
     "since": "2026-11-18",
-    "vs_spy": -0.0357
+    "vs_spy": -0.028
    },
    {
     "ticker": "MCK",
     "since": "2026-11-18",
-    "vs_spy": -0.0302
+    "vs_spy": -0.0165
    },
    {
     "ticker": "MMM",
     "since": "2026-11-18",
-    "vs_spy": 0.034
+    "vs_spy": 0.0403
    }
   ]
  }
