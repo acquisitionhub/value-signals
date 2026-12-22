@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 13:48 UTC",
+ "updated": "2026-12-22 14:44 UTC",
  "settings": {
   "odd_top_share": 0.05,
   "odd_seeds": 5,
@@ -12,57 +12,49 @@
  },
  "mood": {
   "today": "Stressed",
-  "since": "2026-11-05",
-  "confidence": 0.98,
+  "since": "2026-12-22",
+  "confidence": 0.89,
   "exposure": 0.2,
   "now": {
-   "trend_20d": 0.0193,
-   "trend_60d": -0.049,
-   "vol_20d": 0.2977,
+   "trend_20d": 0.0106,
+   "trend_60d": -0.046,
+   "vol_20d": 0.2122,
    "vs_200d": -0.0058,
-   "drawdown": -0.0634
+   "drawdown": -0.0627
   },
   "stats": {
    "Calm": {
     "days": 234,
-    "share": 0.727,
+    "share": 0.722,
     "next20_avg": 0.0056,
     "next20_worst": -0.0719,
     "next20_down_share": 0.372
    },
    "Choppy": {
-    "days": 73,
-    "share": 0.227,
-    "next20_avg": 0.0059,
+    "days": 74,
+    "share": 0.228,
+    "next20_avg": 0.0068,
     "next20_worst": -0.091,
-    "next20_down_share": 0.583
+    "next20_down_share": 0.565
    },
    "Stressed": {
-    "days": 15,
-    "share": 0.047,
+    "days": 16,
+    "share": 0.049,
     "next20_avg": 0.0455,
     "next20_worst": 0.0409,
     "next20_down_share": 0.0
    }
   },
   "baseline": {
-   "next20_avg": 0.0067,
-   "next20_down_share": 0.404,
+   "next20_avg": 0.0069,
+   "next20_down_share": 0.401,
    "next20_worst": -0.091
   },
-  "oos_days": 322,
+  "oos_days": 324,
   "oos_from": "2025-09-10",
-  "history_days": 574,
+  "history_days": 576,
   "history_from": "2024-09-06",
   "recent": [
-   {
-    "d": "2026-09-25",
-    "m": "Calm"
-   },
-   {
-    "d": "2026-09-28",
-    "m": "Calm"
-   },
    {
     "d": "2026-09-29",
     "m": "Calm"
@@ -293,6 +285,14 @@
    },
    {
     "d": "2026-12-18",
+    "m": "Stressed"
+   },
+   {
+    "d": "2026-12-21",
+    "m": "Choppy"
+   },
+   {
+    "d": "2026-12-22",
     "m": "Stressed"
    }
   ]
@@ -1754,34 +1754,34 @@
   ]
  },
  "track_record": {
-  "checked": 12,
-  "avg_vs_spy": 0.096,
-  "lagged_share": 0.333,
+  "checked": 16,
+  "avg_vs_spy": 0.0644,
+  "lagged_share": 0.375,
   "worst": [
+   {
+    "ticker": "APD",
+    "since": "2026-11-21",
+    "vs_spy": -0.0696
+   },
    {
     "ticker": "XYZ",
     "since": "2026-11-18",
-    "vs_spy": -0.0589
+    "vs_spy": -0.0647
    },
    {
     "ticker": "SBUX",
     "since": "2026-11-18",
-    "vs_spy": -0.0305
+    "vs_spy": -0.0413
    },
    {
     "ticker": "TTWO",
     "since": "2026-11-18",
-    "vs_spy": -0.028
+    "vs_spy": -0.0341
    },
    {
-    "ticker": "MCK",
-    "since": "2026-11-18",
-    "vs_spy": -0.0165
-   },
-   {
-    "ticker": "MMM",
-    "since": "2026-11-18",
-    "vs_spy": 0.0403
+    "ticker": "NVDA",
+    "since": "2026-11-21",
+    "vs_spy": -0.0056
    }
   ]
  }
