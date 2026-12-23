@@ -10,7 +10,7 @@
    "0001045810-26-000082:cfo_exit",
    "0001045810-26-000026:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "BA": {
   "signal": "GREY",
@@ -19,7 +19,7 @@
   "smart": true,
   "idea": true,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "NEE": {
   "signal": "GREY",
@@ -30,7 +30,7 @@
   "trig": [
    "0000753308-26-000022:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "APD": {
   "signal": "GREY",
@@ -41,7 +41,7 @@
   "trig": [
    "0001193125-26-487753:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "PEG": {
   "signal": "GREY",
@@ -50,7 +50,7 @@
   "smart": false,
   "idea": true,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "TEVA": {
   "signal": "GREY",
@@ -59,16 +59,7 @@
   "smart": false,
   "idea": true,
   "trig": [],
-  "date": "2026-12-22"
- },
- "F": {
-  "signal": "GREY",
-  "strong": false,
-  "stars": 0,
-  "smart": false,
-  "idea": true,
-  "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "VST": {
   "signal": "GREY",
@@ -77,16 +68,16 @@
   "smart": false,
   "idea": true,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
- "WDC": {
+ "F": {
   "signal": "GREY",
   "strong": false,
   "stars": 0,
   "smart": false,
   "idea": true,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "ECHO": {
   "signal": "GREY",
@@ -95,7 +86,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "CRWV": {
   "signal": "GREY",
@@ -104,7 +95,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "GM": {
   "signal": "GREY",
@@ -115,7 +106,16 @@
   "trig": [
    "0001193125-26-437768:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
+ },
+ "WDC": {
+  "signal": "GREY",
+  "strong": false,
+  "stars": 0,
+  "smart": false,
+  "idea": false,
+  "trig": [],
+  "date": "2026-12-23"
  },
  "ORCL": {
   "signal": "GREY",
@@ -124,7 +124,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "KMI": {
   "signal": "GREY",
@@ -133,7 +133,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "LNG": {
   "signal": "GREY",
@@ -142,7 +142,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "MRNA": {
   "signal": "GREY",
@@ -151,7 +151,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "RCL": {
   "signal": "GREY",
@@ -160,7 +160,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "ROIV": {
   "signal": "GREY",
@@ -169,7 +169,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "SO": {
   "signal": "GREY",
@@ -178,7 +178,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "VRSN": {
   "signal": "GREY",
@@ -187,7 +187,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "HEI": {
   "signal": "HOLD",
@@ -196,7 +196,7 @@
   "smart": true,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "WMB": {
   "signal": "GREY",
@@ -205,7 +205,7 @@
   "smart": true,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "ADBE": {
   "signal": "AMBER",
@@ -216,7 +216,7 @@
   "trig": [
    "0000796343-26-000109:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "CVS": {
   "signal": "GREY",
@@ -227,7 +227,7 @@
   "trig": [
    "0000064803-26-000017:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "INTC": {
   "signal": "GREY",
@@ -238,7 +238,7 @@
   "trig": [
    "0000050863-26-000083:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "NKE": {
   "signal": "GREY",
@@ -250,7 +250,7 @@
    "0000320187-26-000112:cfo_exit",
    "0000320187-26-000070:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "SNOW": {
   "signal": "GREY",
@@ -261,7 +261,7 @@
   "trig": [
    "0001628280-26-076732:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "ABBV": {
   "signal": "GREY",
@@ -270,7 +270,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "CRWD": {
   "signal": "GREY",
@@ -279,7 +279,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "CSX": {
   "signal": "GREY",
@@ -288,7 +288,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "CVNA": {
   "signal": "GREY",
@@ -297,7 +297,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "DUK": {
   "signal": "GREY",
@@ -306,7 +306,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "GOOGL": {
   "signal": "GREY",
@@ -317,7 +317,7 @@
   "trig": [
    "0001652044-26-000031:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "HCA": {
   "signal": "GREY",
@@ -326,7 +326,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "JCI": {
   "signal": "GREY",
@@ -335,7 +335,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "LIN": {
   "signal": "GREY",
@@ -344,7 +344,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "LOW": {
   "signal": "GREY",
@@ -353,7 +353,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "MAR": {
   "signal": "GREY",
@@ -362,7 +362,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "MRVL": {
   "signal": "GREY",
@@ -371,7 +371,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "NET": {
   "signal": "GREY",
@@ -380,7 +380,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "PFE": {
   "signal": "GREY",
@@ -391,7 +391,7 @@
   "trig": [
    "0000078003-26-000085:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "SBUX": {
   "signal": "GREY",
@@ -400,7 +400,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "SHW": {
   "signal": "GREY",
@@ -409,7 +409,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "TXN": {
   "signal": "GREY",
@@ -418,7 +418,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "V": {
   "signal": "GREY",
@@ -427,7 +427,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "INTU": {
   "signal": "AMBER",
@@ -436,7 +436,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "KO": {
   "signal": "GREY",
@@ -445,7 +445,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "MA": {
   "signal": "AMBER",
@@ -456,7 +456,7 @@
   "trig": [
    "0001141391-26-000034:cfo_exit"
   ],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "MO": {
   "signal": "GREY",
@@ -465,7 +465,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "PG": {
   "signal": "GREY",
@@ -474,7 +474,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "T": {
   "signal": "GREY",
@@ -483,7 +483,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "TGT": {
   "signal": "GREY",
@@ -492,7 +492,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "VZ": {
   "signal": "GREY",
@@ -501,7 +501,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "AAPL": {
   "signal": "GREY",
@@ -510,7 +510,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "BKNG": {
   "signal": "AMBER",
@@ -519,7 +519,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "DG": {
   "signal": "GREY",
@@ -528,7 +528,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "JNJ": {
   "signal": "GREY",
@@ -537,7 +537,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "MELI": {
   "signal": "AMBER",
@@ -546,7 +546,7 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  },
  "MSFT": {
   "signal": "GREY",
@@ -555,6 +555,6 @@
   "smart": false,
   "idea": false,
   "trig": [],
-  "date": "2026-12-22"
+  "date": "2026-12-23"
  }
 }
