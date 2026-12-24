@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 14:34 UTC",
+ "updated": "2026-12-24 14:34 UTC",
  "symbol": "SPY",
  "feed": "sip",
  "rules": {
@@ -186,12 +186,12 @@
   ]
  },
  "trial": {
-  "trades": 39,
-  "win_rate": 0.359,
-  "avg_r": -0.273,
-  "total_r": -10.66,
-  "return": -0.0524,
-  "end_equity": 4738.18,
+  "trades": 41,
+  "win_rate": 0.341,
+  "avg_r": -0.319,
+  "total_r": -13.06,
+  "return": -0.0637,
+  "end_equity": 4681.59,
   "max_drawdown": 0.086,
   "by_setup": {
    "A": {
@@ -201,10 +201,10 @@
     "total_r": -3.19
    },
    "B": {
-    "trades": 13,
-    "win_rate": 0.385,
-    "avg_r": -0.278,
-    "total_r": -3.62
+    "trades": 14,
+    "win_rate": 0.357,
+    "avg_r": -0.344,
+    "total_r": -4.81
    },
    "C1": {
     "trades": 10,
@@ -225,24 +225,24 @@
     "total_r": -1.17
    },
    "D2": {
-    "trades": 0,
-    "win_rate": null,
-    "avg_r": null,
-    "total_r": 0
+    "trades": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.21,
+    "total_r": -1.21
    }
   },
-  "days": 20
+  "days": 21
  },
  "scorecard": {
   "tests": [
    {
     "test": "Number of trades (40 or more)",
-    "value": 39,
-    "pass": false
+    "value": 41,
+    "pass": true
    },
    {
     "test": "Average result per trade after costs (+0.2R or better)",
-    "value": -0.273,
+    "value": -0.319,
     "pass": false
    },
    {
@@ -257,11 +257,11 @@
    },
    {
     "test": "Profitable weeks (at least 3 of the last 4)",
-    "value": "2 of 4",
+    "value": "1 of 4",
     "pass": false
    }
   ],
-  "passed": 1,
+  "passed": 2,
   "weeks": [
    {
     "week": "2026-W48",
@@ -281,9 +281,9 @@
    },
    {
     "week": "2026-W52",
-    "pnl": 30.5
+    "pnl": -26.09
    }
   ],
-  "verdict": "Trial running: day 30 of 30 (decision on 2026-12-24)."
+  "verdict": "FAIL (2 of 5 tests passed): no proven edge. Don't trade these rules live."
  }
 }
