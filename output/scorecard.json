@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "started": "2026-11-15",
  "decision_date": "2027-02-13",
- "days": 40,
+ "days": 41,
  "start_equity": 100000.0,
  "equity": 99197.77,
  "return": -0.008022299999999927,
@@ -62,5 +62,5 @@
   }
  ],
  "passed": 2,
- "verdict": "Trial running: day 40 of 90 (decision on 2027-02-13)."
+ "verdict": "Trial running: day 41 of 90 (decision on 2027-02-13)."
 }
