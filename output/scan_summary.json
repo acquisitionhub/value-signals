@@ -1,8 +1,8 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-26",
  "scanned": 500,
  "analysed": 290,
- "skipped_financials": 94,
+ "skipped_financials": 95,
  "data_errors": 31,
  "passed": 6,
  "discovered": [
@@ -14,18 +14,18 @@
   "HEI"
  ],
  "bearish": [
-  "ECHO",
   "CRWV",
+  "ECHO",
   "WDC",
   "SO",
   "MRNA",
   "RCL",
-  "KMI",
   "GM",
+  "KMI",
   "APD",
   "LNG",
-  "F",
   "VST",
+  "F",
   "TEVA",
   "PEG",
   "ROIV",
@@ -45,13 +45,13 @@
   "NET",
   "BA",
   "LOW",
+  "HCA",
   "SNOW",
   "MAR",
-  "HCA",
   "DUK",
   "WMB",
-  "CSX",
   "CVNA",
+  "CSX",
   "JCI",
   "SHW"
  ]
