@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "started": "2026-11-15",
  "decision_date": "2027-02-13",
- "days": 46,
+ "days": 47,
  "start_equity": 100000.0,
- "equity": 99100.12,
- "return": -0.008998800000000085,
- "spx_return": -0.036657960677211054,
+ "equity": 99050.07,
+ "return": -0.009499299999999877,
+ "spx_return": -0.04136449812401388,
  "max_drawdown": 0.010018699999999936,
  "trades": 7,
  "open": 1,
  "closed": 6,
  "win_rate": 0.0,
  "avg_win": null,
- "avg_loss": -0.03612541352566193,
+ "avg_loss": -0.03761796641735271,
  "best": {
   "ticker": "DG",
   "opened": "2026-11-15",
@@ -38,11 +38,11 @@
   "open": false,
   "reason": "debt up more than 20% in two years"
  },
- "return_ex_best": -0.008998800000000046,
+ "return_ex_best": -0.00949929999999993,
  "tests": [
   {
    "test": "Beats the S&P 500 by 2+ points",
-   "value": 0.02765916067721097,
+   "value": 0.031865198124014005,
    "pass": true
   },
   {
@@ -57,10 +57,10 @@
   },
   {
    "test": "Still beats the S&P 500 without the single best trade",
-   "value": 0.027659160677211008,
+   "value": 0.03186519812401395,
    "pass": true
   }
  ],
  "passed": 3,
- "verdict": "Trial running: day 46 of 90 (decision on 2027-02-13)."
+ "verdict": "Trial running: day 47 of 90 (decision on 2027-02-13)."
 }
